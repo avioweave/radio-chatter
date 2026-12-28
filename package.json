@@ -1,0 +1,44 @@
+{
+  "name": "@lewismoten/avioweave-radio-chatter",
+  "version": "0.1.0",
+  "description": "AvioWeave Radio Chatter. Believable radio traffic for a non-towered airport in a browser flight sim: self-announce calls, unicom, automated weather, emergencies, airspace warnings, event calls, cockpit callouts and an instructor, voiced with local speech clips. Part of the AvioWeave family.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "audio/",
+    "locations/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "node test/browser.mjs",
+    "voice-list": "node scripts/build-voice-list.mjs",
+    "render-voices": "python3 scripts/render_voices.py",
+    "manifest": "python3 scripts/render_voices.py --manifest"
+  },
+  "keywords": [
+    "avioweave",
+    "aviation",
+    "flight-simulator",
+    "radio",
+    "ctaf",
+    "phraseology",
+    "web-audio",
+    "speech"
+  ],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lewismoten/avioweave-radio-chatter.git"
+  },
+  "homepage": "https://lewismoten.github.io/avioweave-radio-chatter/",
+  "bugs": {
+    "url": "https://github.com/lewismoten/avioweave-radio-chatter/issues"
+  }
+}

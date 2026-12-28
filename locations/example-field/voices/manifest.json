@@ -1,0 +1,661 @@
+{
+ "format": "avioweave-radio-chatter-clips",
+ "version": 1,
+ "engine": {
+  "name": "Kokoro-82M",
+  "license": "Apache-2.0",
+  "voices_license": "Apache-2.0",
+  "source": "https://huggingface.co/hexgrad/Kokoro-82M"
+ },
+ "sampleRate": 24000,
+ "speed": 1.1,
+ "encoding": {
+  "ogg": "Opus 24 kbit/s mono",
+  "mp3": "MP3 32 kbit/s mono 24 kHz"
+ },
+ "voices": [
+  {
+   "id": "af_heart",
+   "lang": "a"
+  },
+  {
+   "id": "am_michael",
+   "lang": "a"
+  },
+  {
+   "id": "bf_emma",
+   "lang": "b"
+  },
+  {
+   "id": "bm_fable",
+   "lang": "b"
+  }
+ ],
+ "totalBytes": 424424,
+ "clips": {
+  "af_heart/example-field": {
+   "ogg": {
+    "file": "af_heart/example-field.ogg",
+    "bytes": 3224,
+    "sha256": "b4ded2266c0baee9c385a9f3d90120530d7c70af2df4826f6e527b79e0a99955"
+   },
+   "mp3": {
+    "file": "af_heart/example-field.mp3",
+    "bytes": 4224,
+    "sha256": "ae93fbb6c049177393ac4772a0ce9dc98449b22eecaca1a8439bcf2b9c9a01d8"
+   },
+   "seconds": 1.056
+  },
+  "af_heart/example-approach": {
+   "ogg": {
+    "file": "af_heart/example-approach.ogg",
+    "bytes": 3337,
+    "sha256": "86a0845ae68512c300b3983baceed99b96cb633bd186f11ecd02bc8d3271d691"
+   },
+   "mp3": {
+    "file": "af_heart/example-approach.mp3",
+    "bytes": 4320,
+    "sha256": "6df46a236a9a512e631eb47fc724c881bd94932c9b59590afa1f78010858263c"
+   },
+   "seconds": 1.08
+  },
+  "af_heart/maple-hill": {
+   "ogg": {
+    "file": "af_heart/maple-hill.ogg",
+    "bytes": 2557,
+    "sha256": "6ca56699859f23ad50f72f86e73b3f38ef39d3299bbed48062e5d10cc7829787"
+   },
+   "mp3": {
+    "file": "af_heart/maple-hill.mp3",
+    "bytes": 3360,
+    "sha256": "09590388ac0d4dcb82eb9e7c9703c525d50ae9e530c377536166e6c32057f60c"
+   },
+   "seconds": 0.84
+  },
+  "af_heart/pine-valley": {
+   "ogg": {
+    "file": "af_heart/pine-valley.ogg",
+    "bytes": 2325,
+    "sha256": "503f357adfbd89d3a830f0d90746d6d75e102cce0f159387f19bcca741d47201"
+   },
+   "mp3": {
+    "file": "af_heart/pine-valley.mp3",
+    "bytes": 3168,
+    "sha256": "0ca66f7650e4fd6f90d850e1aa3bf5f5664f756ced10375b07665688c6cc6a50"
+   },
+   "seconds": 0.792
+  },
+  "af_heart/the-north-range-restricted-area": {
+   "ogg": {
+    "file": "af_heart/the-north-range-restricted-area.ogg",
+    "bytes": 5231,
+    "sha256": "7db9969e685ac6c13c31d7703d21b58b547d8f4aa95c34118ef32d2ad395fe75"
+   },
+   "mp3": {
+    "file": "af_heart/the-north-range-restricted-area.mp3",
+    "bytes": 6816,
+    "sha256": "f5a28d8693b3660915b7d311294c4e4ac0e1218959333ed7e5e2c5eb0e40921a"
+   },
+   "seconds": 1.704
+  },
+  "af_heart/pine-hollow-park": {
+   "ogg": {
+    "file": "af_heart/pine-hollow-park.ogg",
+    "bytes": 3151,
+    "sha256": "425f414fad137df5ad44b5a4d05e6e5cfbd261710b0b4dcad178294368951848"
+   },
+   "mp3": {
+    "file": "af_heart/pine-hollow-park.mp3",
+    "bytes": 4128,
+    "sha256": "7921f64207e37b61f9daf4c40feae57d3e474aa9a3a497f5f50e6f19ac3ae391"
+   },
+   "seconds": 1.032
+  },
+  "af_heart/lakeside-charlie-airspace": {
+   "ogg": {
+    "file": "af_heart/lakeside-charlie-airspace.ogg",
+    "bytes": 4581,
+    "sha256": "efb591f5f782ec5e90e1a4b434278fb8f404a0dba7c64c0a74bafcf79beae029"
+   },
+   "mp3": {
+    "file": "af_heart/lakeside-charlie-airspace.mp3",
+    "bytes": 5952,
+    "sha256": "a6445d06215610b2c9816909bbdc6ec274894481f92da02740299cc613283575"
+   },
+   "seconds": 1.488
+  },
+  "af_heart/the-grain-elevator": {
+   "ogg": {
+    "file": "af_heart/the-grain-elevator.ogg",
+    "bytes": 3368,
+    "sha256": "314d4ae88f6d78483dc10c4c77dbf17baa23950ab144e06c47cc928ab44a1cc8"
+   },
+   "mp3": {
+    "file": "af_heart/the-grain-elevator.mp3",
+    "bytes": 4320,
+    "sha256": "5aa0fcd67a7a1d7aaab07cea589aa60ee20a50c035a0b2b0daf3a43d78614a27"
+   },
+   "seconds": 1.08
+  },
+  "af_heart/the-river-bridge": {
+   "ogg": {
+    "file": "af_heart/the-river-bridge.ogg",
+    "bytes": 2976,
+    "sha256": "b4db53685d29949fc84115c75de0e71593d27036e3f36460229587f8c1a386ab"
+   },
+   "mp3": {
+    "file": "af_heart/the-river-bridge.mp3",
+    "bytes": 3840,
+    "sha256": "52765260fae0de407cf95ae49c03c53c9c7f64924342ec6ced58a0e778d8a358"
+   },
+   "seconds": 0.96
+  },
+  "af_heart/the-quarry": {
+   "ogg": {
+    "file": "af_heart/the-quarry.ogg",
+    "bytes": 2139,
+    "sha256": "33f064ade149917e7b996e83a631aa74961715982dbbd1d166d861d349b51bef"
+   },
+   "mp3": {
+    "file": "af_heart/the-quarry.mp3",
+    "bytes": 2784,
+    "sha256": "4123d94aec18e2710a63c03d14d25f0d8a78d3a5b6bd06962d4aa6a1394a09fd"
+   },
+   "seconds": 0.696
+  },
+  "af_heart/flour-sack-drop": {
+   "ogg": {
+    "file": "af_heart/flour-sack-drop.ogg",
+    "bytes": 3532,
+    "sha256": "d4e6cd5fdd7002b3783c9143f206230c43cbb28a028eb34ccbd51dfce3c4b2d8"
+   },
+   "mp3": {
+    "file": "af_heart/flour-sack-drop.mp3",
+    "bytes": 4704,
+    "sha256": "8d72e8852e7a4ad1f0895a95208199a7d326bda6fc4e7c5396522959d6f4b580"
+   },
+   "seconds": 1.176
+  },
+  "af_heart/drop-boss": {
+   "ogg": {
+    "file": "af_heart/drop-boss.ogg",
+    "bytes": 2548,
+    "sha256": "bae344126cb8097a4aad62160a60f6dcfb25d4da1849edfcf35fa715c9926ff2"
+   },
+   "mp3": {
+    "file": "af_heart/drop-boss.mp3",
+    "bytes": 3360,
+    "sha256": "85c248adda12f501862a46d92fde1c00d6ec3b1279af95ed4c50e268edf57713"
+   },
+   "seconds": 0.84
+  },
+  "am_michael/example-field": {
+   "ogg": {
+    "file": "am_michael/example-field.ogg",
+    "bytes": 3470,
+    "sha256": "991a5fdec1979404c5a7973b455c915ac3ecdca9cd03ef530acc64f3f27d5697"
+   },
+   "mp3": {
+    "file": "am_michael/example-field.mp3",
+    "bytes": 4416,
+    "sha256": "be21df7bbccbd5669085a7e5d529bc2e11382ab24aca1d5b6041999bf16cd19e"
+   },
+   "seconds": 1.104
+  },
+  "am_michael/example-approach": {
+   "ogg": {
+    "file": "am_michael/example-approach.ogg",
+    "bytes": 3968,
+    "sha256": "5206498d211427a4b76f8d1435fb238b7b9eb52a96b30bd4f16a46e122f32d02"
+   },
+   "mp3": {
+    "file": "am_michael/example-approach.mp3",
+    "bytes": 5088,
+    "sha256": "c0bfb57db4a398593a3c9a461d681b2b76f73a18a72562812df8fd0d4660a4bf"
+   },
+   "seconds": 1.272
+  },
+  "am_michael/maple-hill": {
+   "ogg": {
+    "file": "am_michael/maple-hill.ogg",
+    "bytes": 2872,
+    "sha256": "68ea2b78c866ae67fa88af18f2e2ca8ce26955aed3756d21b1b477a63c092265"
+   },
+   "mp3": {
+    "file": "am_michael/maple-hill.mp3",
+    "bytes": 3552,
+    "sha256": "5154a746aa913774fae940eec3214d3b5648ab92323bf1c49b4573ea34b9df79"
+   },
+   "seconds": 0.888
+  },
+  "am_michael/pine-valley": {
+   "ogg": {
+    "file": "am_michael/pine-valley.ogg",
+    "bytes": 2639,
+    "sha256": "bd631096a97b94c5995b737f7502e415626ae4b1c2fafc13707bec5e0ceac69b"
+   },
+   "mp3": {
+    "file": "am_michael/pine-valley.mp3",
+    "bytes": 3360,
+    "sha256": "a6ea7e139997adefe874388091434a8f005f66de1e1ca43dccc29b070d8cca88"
+   },
+   "seconds": 0.84
+  },
+  "am_michael/the-north-range-restricted-area": {
+   "ogg": {
+    "file": "am_michael/the-north-range-restricted-area.ogg",
+    "bytes": 5923,
+    "sha256": "73da4b88f2fe8058096a765055efbdc04c92a267e07adbbec7966320ab60edc3"
+   },
+   "mp3": {
+    "file": "am_michael/the-north-range-restricted-area.mp3",
+    "bytes": 7488,
+    "sha256": "ed5dc866c43d68bd916536f089a2013c98add82f748d48a8051846e3dc725361"
+   },
+   "seconds": 1.872
+  },
+  "am_michael/pine-hollow-park": {
+   "ogg": {
+    "file": "am_michael/pine-hollow-park.ogg",
+    "bytes": 3535,
+    "sha256": "1d7b127eecc41880e768ccf0b75f21730027c4bd62c35f4caf9a2c72da221d7b"
+   },
+   "mp3": {
+    "file": "am_michael/pine-hollow-park.mp3",
+    "bytes": 4512,
+    "sha256": "fe3d4dd6a348fbb7fb3feec3a495345503c5063964dc65e25d5086357f719b9d"
+   },
+   "seconds": 1.128
+  },
+  "am_michael/lakeside-charlie-airspace": {
+   "ogg": {
+    "file": "am_michael/lakeside-charlie-airspace.ogg",
+    "bytes": 5090,
+    "sha256": "3d6d861daf849d8b4e3930428e7af80a350e7f9231f7eb9f3cfa3d2c5360d4c8"
+   },
+   "mp3": {
+    "file": "am_michael/lakeside-charlie-airspace.mp3",
+    "bytes": 6528,
+    "sha256": "b16a4199ea265f4231ee760f8846f941fbf67260865c1b1875a883f7fd780e69"
+   },
+   "seconds": 1.632
+  },
+  "am_michael/the-grain-elevator": {
+   "ogg": {
+    "file": "am_michael/the-grain-elevator.ogg",
+    "bytes": 3791,
+    "sha256": "08b7153bd1eb1f2f0542c63760c2d608ead515ed61fab763eabf805db597081c"
+   },
+   "mp3": {
+    "file": "am_michael/the-grain-elevator.mp3",
+    "bytes": 4800,
+    "sha256": "da67101ccba07f6e91f5c9107162c78854fee0b6f4ac7bdee49162f650e46fe2"
+   },
+   "seconds": 1.2
+  },
+  "am_michael/the-river-bridge": {
+   "ogg": {
+    "file": "am_michael/the-river-bridge.ogg",
+    "bytes": 3481,
+    "sha256": "4bcbc08f546b6373de7a50c60f5ce0a428ca60b9380a1b0c15bb19ac4c78feee"
+   },
+   "mp3": {
+    "file": "am_michael/the-river-bridge.mp3",
+    "bytes": 4416,
+    "sha256": "81dc939d1b304a29ff53c45a1d205c67f3c7b673c0c4505cb26fc6589a97e15d"
+   },
+   "seconds": 1.104
+  },
+  "am_michael/the-quarry": {
+   "ogg": {
+    "file": "am_michael/the-quarry.ogg",
+    "bytes": 2498,
+    "sha256": "48346e47571e367bf78114337ff3fe6fb92c1373b517ca0a010a36196a0ed73c"
+   },
+   "mp3": {
+    "file": "am_michael/the-quarry.mp3",
+    "bytes": 3072,
+    "sha256": "043e49f885d9e93dafaef3712c24f4a0baafc67b9851946f0fd33a62e0930e30"
+   },
+   "seconds": 0.768
+  },
+  "am_michael/flour-sack-drop": {
+   "ogg": {
+    "file": "am_michael/flour-sack-drop.ogg",
+    "bytes": 3670,
+    "sha256": "9f585b73b6160d1ff43d519554732b402a2a5ec245a83a3360430537e82e8923"
+   },
+   "mp3": {
+    "file": "am_michael/flour-sack-drop.mp3",
+    "bytes": 4704,
+    "sha256": "af8a9db96fb9ca0d2518e300d9dcef3462ad5a5a68bada6826f4151760a805a3"
+   },
+   "seconds": 1.176
+  },
+  "am_michael/drop-boss": {
+   "ogg": {
+    "file": "am_michael/drop-boss.ogg",
+    "bytes": 2801,
+    "sha256": "c2da5d5b12d436257af69bfeef56a6880bc15482006f3b35c950529599599b5f"
+   },
+   "mp3": {
+    "file": "am_michael/drop-boss.mp3",
+    "bytes": 3648,
+    "sha256": "d325289026adfe3bbfd1882762b8bb335536749ed6308ebf4dfa1f817e8aead2"
+   },
+   "seconds": 0.912
+  },
+  "bf_emma/example-field": {
+   "ogg": {
+    "file": "bf_emma/example-field.ogg",
+    "bytes": 3650,
+    "sha256": "0ecf2534479e93bf989f3687c1beb3bd92985edd7f3bca784cdaf0c3f9761b7a"
+   },
+   "mp3": {
+    "file": "bf_emma/example-field.mp3",
+    "bytes": 4800,
+    "sha256": "9ad5d66fbc9d60c89089abce8b6058d804657207b2f6c57478a6f7eba278ac9c"
+   },
+   "seconds": 1.2
+  },
+  "bf_emma/example-approach": {
+   "ogg": {
+    "file": "bf_emma/example-approach.ogg",
+    "bytes": 3736,
+    "sha256": "43879aa01b0453f703be80f7b854c677caf44e28cd7d6576e15f21cf016bf3d7"
+   },
+   "mp3": {
+    "file": "bf_emma/example-approach.mp3",
+    "bytes": 4800,
+    "sha256": "cd3e499f408092b3629b8698462b7d831603b8e1dca8f3d31e1bf3f226b95106"
+   },
+   "seconds": 1.2
+  },
+  "bf_emma/maple-hill": {
+   "ogg": {
+    "file": "bf_emma/maple-hill.ogg",
+    "bytes": 3911,
+    "sha256": "990c5fc6ff5b183b13a84cb8bf1d30728b86864d4f1e09a151ace9c2094d979f"
+   },
+   "mp3": {
+    "file": "bf_emma/maple-hill.mp3",
+    "bytes": 5664,
+    "sha256": "a1ca7c5e8ebc44d546bde92c7060c66ab9f20e24b2d49f3c5a9925fc07ace64a"
+   },
+   "seconds": 1.416
+  },
+  "bf_emma/pine-valley": {
+   "ogg": {
+    "file": "bf_emma/pine-valley.ogg",
+    "bytes": 3546,
+    "sha256": "c39d317889a0c299f01ff633cc8f92f5d60ceef57085da0ceed956785d7fc385"
+   },
+   "mp3": {
+    "file": "bf_emma/pine-valley.mp3",
+    "bytes": 5280,
+    "sha256": "e3f49c211c5c02511fb24796cb7551845b4030c198d5c11d5866dd03486dfe9e"
+   },
+   "seconds": 1.32
+  },
+  "bf_emma/the-north-range-restricted-area": {
+   "ogg": {
+    "file": "bf_emma/the-north-range-restricted-area.ogg",
+    "bytes": 5924,
+    "sha256": "6c0bfdaa31d5f9ecb5da797f191680b2ba35f8ab2960c93a7075376ee8eb531b"
+   },
+   "mp3": {
+    "file": "bf_emma/the-north-range-restricted-area.mp3",
+    "bytes": 7680,
+    "sha256": "f0c7d781f83481f7c26c4c2db5f9f8bc2dd53db37da7845149263087d34d8722"
+   },
+   "seconds": 1.92
+  },
+  "bf_emma/pine-hollow-park": {
+   "ogg": {
+    "file": "bf_emma/pine-hollow-park.ogg",
+    "bytes": 3764,
+    "sha256": "ff3f85d1ac29fe69330971fb7c186c0e01289367ac1fcdb64ea3e62faf3305ea"
+   },
+   "mp3": {
+    "file": "bf_emma/pine-hollow-park.mp3",
+    "bytes": 4992,
+    "sha256": "c7df123beec32cc2a802c0515b3beef3569956b2f7325cf79eb206e7460d102f"
+   },
+   "seconds": 1.248
+  },
+  "bf_emma/lakeside-charlie-airspace": {
+   "ogg": {
+    "file": "bf_emma/lakeside-charlie-airspace.ogg",
+    "bytes": 5024,
+    "sha256": "79b1f289f9502b9e547a053bf4cfff41cff994ad40ef661f276e82cadf91d1c1"
+   },
+   "mp3": {
+    "file": "bf_emma/lakeside-charlie-airspace.mp3",
+    "bytes": 6528,
+    "sha256": "795098497d3a6e0d4a6bfa99742c2dbda98caeb36c1d42ca6e7f7cd3afeb0c6f"
+   },
+   "seconds": 1.632
+  },
+  "bf_emma/the-grain-elevator": {
+   "ogg": {
+    "file": "bf_emma/the-grain-elevator.ogg",
+    "bytes": 3983,
+    "sha256": "c561fe31736724bfcc73adcab43a2b21299e695d2b3492de7ece0da2f16503d9"
+   },
+   "mp3": {
+    "file": "bf_emma/the-grain-elevator.mp3",
+    "bytes": 5184,
+    "sha256": "112b8a15a85b855ae00a31b25286b30336dd6355e2610815b5ea26493e13c2a9"
+   },
+   "seconds": 1.296
+  },
+  "bf_emma/the-river-bridge": {
+   "ogg": {
+    "file": "bf_emma/the-river-bridge.ogg",
+    "bytes": 3345,
+    "sha256": "8c484537b01221199a3578b6afb562384395a7fdab2ecf8eb049fa330419242d"
+   },
+   "mp3": {
+    "file": "bf_emma/the-river-bridge.mp3",
+    "bytes": 4320,
+    "sha256": "0bbe54aca0a2031a84a20b76412d5f0d9f0da1f55217da57da8fa745da319e8f"
+   },
+   "seconds": 1.08
+  },
+  "bf_emma/the-quarry": {
+   "ogg": {
+    "file": "bf_emma/the-quarry.ogg",
+    "bytes": 2951,
+    "sha256": "ac233b6f120c0574ac553093ddef97663a1a56802319340f3668fda8df2dc9fb"
+   },
+   "mp3": {
+    "file": "bf_emma/the-quarry.mp3",
+    "bytes": 4320,
+    "sha256": "a2d279777de5671908bef5f29e54bf54800add9183f962b527460e509ef5086d"
+   },
+   "seconds": 1.08
+  },
+  "bf_emma/flour-sack-drop": {
+   "ogg": {
+    "file": "bf_emma/flour-sack-drop.ogg",
+    "bytes": 3926,
+    "sha256": "7f144ae0a94861a2e1f6bea5dc090a1441ea6da623b65f96599acda4477e1cf8"
+   },
+   "mp3": {
+    "file": "bf_emma/flour-sack-drop.mp3",
+    "bytes": 5184,
+    "sha256": "8157aac1c40bd3661538388929385cb8cba8b44037dcebb545e961c02e1fe9f9"
+   },
+   "seconds": 1.296
+  },
+  "bf_emma/drop-boss": {
+   "ogg": {
+    "file": "bf_emma/drop-boss.ogg",
+    "bytes": 2758,
+    "sha256": "5a27685f2005bfd60fdb65a82f99884343e791e707ee91ec55acc756b9a804d9"
+   },
+   "mp3": {
+    "file": "bf_emma/drop-boss.mp3",
+    "bytes": 3648,
+    "sha256": "7415526329ce805621bd7c4082a012a86810236b1493b872be2fc36b944026dc"
+   },
+   "seconds": 0.912
+  },
+  "bm_fable/example-field": {
+   "ogg": {
+    "file": "bm_fable/example-field.ogg",
+    "bytes": 4289,
+    "sha256": "8d46fb4751dcbbee002787e1b4525e073c8278e13a5813b655b6209adf5e5fed"
+   },
+   "mp3": {
+    "file": "bm_fable/example-field.mp3",
+    "bytes": 5952,
+    "sha256": "8fe53228bf738f7b49b7b2bd656dafd93928e30ed758f1402215fd12c322283b"
+   },
+   "seconds": 1.488
+  },
+  "bm_fable/example-approach": {
+   "ogg": {
+    "file": "bm_fable/example-approach.ogg",
+    "bytes": 4633,
+    "sha256": "624f2ef6026d339936bc3827e1d9a5ca98c91b03f32957930731897c88030245"
+   },
+   "mp3": {
+    "file": "bm_fable/example-approach.mp3",
+    "bytes": 6432,
+    "sha256": "68a9e1df5b34d75e59dbaeae0ed04cf33a73e69e60bd4c12e21775338deccc68"
+   },
+   "seconds": 1.608
+  },
+  "bm_fable/maple-hill": {
+   "ogg": {
+    "file": "bm_fable/maple-hill.ogg",
+    "bytes": 3666,
+    "sha256": "efc60b400ff76642923584468de7c4c8fd21e5c061dd45e159a60625e9d76273"
+   },
+   "mp3": {
+    "file": "bm_fable/maple-hill.mp3",
+    "bytes": 5184,
+    "sha256": "817c0acf3fefe3c02712350a60d650d9a1215fb69b08d3df61095069cd8dd138"
+   },
+   "seconds": 1.296
+  },
+  "bm_fable/pine-valley": {
+   "ogg": {
+    "file": "bm_fable/pine-valley.ogg",
+    "bytes": 3553,
+    "sha256": "3834b18b7e4ecdefd419f8bb4ba78ee248d81bca0565c72c4b8cb2b3f832f85a"
+   },
+   "mp3": {
+    "file": "bm_fable/pine-valley.mp3",
+    "bytes": 4992,
+    "sha256": "7da5f7e55421216989bf707e9f83b045d3735467234e6bfbbfc1f24f3b4df0e1"
+   },
+   "seconds": 1.248
+  },
+  "bm_fable/the-north-range-restricted-area": {
+   "ogg": {
+    "file": "bm_fable/the-north-range-restricted-area.ogg",
+    "bytes": 7359,
+    "sha256": "e0e6533632f856593c9fbb41370ba9a686aed52033acc4e5b166d7dc676e85ad"
+   },
+   "mp3": {
+    "file": "bm_fable/the-north-range-restricted-area.mp3",
+    "bytes": 10272,
+    "sha256": "c5bac4fe24eaa6a1cc376abfad738440e777bbe7aab1d73315883d23fb507dcb"
+   },
+   "seconds": 2.568
+  },
+  "bm_fable/pine-hollow-park": {
+   "ogg": {
+    "file": "bm_fable/pine-hollow-park.ogg",
+    "bytes": 4422,
+    "sha256": "d9fb6fb140b6ad746471aa69e0924fc318f100ebd0f7a729ebb68018694db897"
+   },
+   "mp3": {
+    "file": "bm_fable/pine-hollow-park.mp3",
+    "bytes": 6240,
+    "sha256": "18fa30aacfa39df1f89f9851bfe63a05a60e070fc97df62ef8edc6557facc60d"
+   },
+   "seconds": 1.56
+  },
+  "bm_fable/lakeside-charlie-airspace": {
+   "ogg": {
+    "file": "bm_fable/lakeside-charlie-airspace.ogg",
+    "bytes": 5996,
+    "sha256": "492dccfeb35067be600709e6adbaeb8053f094cce9133e0c9297c4db126b8657"
+   },
+   "mp3": {
+    "file": "bm_fable/lakeside-charlie-airspace.mp3",
+    "bytes": 8256,
+    "sha256": "2998bcaec6a55b85d00ba0f79de49fde4751262ca85361d01df516730712e6b9"
+   },
+   "seconds": 2.064
+  },
+  "bm_fable/the-grain-elevator": {
+   "ogg": {
+    "file": "bm_fable/the-grain-elevator.ogg",
+    "bytes": 4433,
+    "sha256": "016121bf25d525962d3173a599a71ddba304454a5701024bd9448b36c73c1e33"
+   },
+   "mp3": {
+    "file": "bm_fable/the-grain-elevator.mp3",
+    "bytes": 6048,
+    "sha256": "7d1ed33eed759f509f19c68b6a25ca554790ba2af1ddf57faf70bcc2cf120e7c"
+   },
+   "seconds": 1.512
+  },
+  "bm_fable/the-river-bridge": {
+   "ogg": {
+    "file": "bm_fable/the-river-bridge.ogg",
+    "bytes": 3699,
+    "sha256": "377e28129690a4102efd8540d2de6ea0bc14618e6aa79a3fe4966de9d543f620"
+   },
+   "mp3": {
+    "file": "bm_fable/the-river-bridge.mp3",
+    "bytes": 5088,
+    "sha256": "7b83a42539b691e779ee7e1cfe90e464ce152eec7f9c8eb27a62cb1f4df38f6b"
+   },
+   "seconds": 1.272
+  },
+  "bm_fable/the-quarry": {
+   "ogg": {
+    "file": "bm_fable/the-quarry.ogg",
+    "bytes": 3032,
+    "sha256": "235396d0d951e6fccb0ab328376c670f403bedf94d4e8f74cb873c4283a1a3f8"
+   },
+   "mp3": {
+    "file": "bm_fable/the-quarry.mp3",
+    "bytes": 4320,
+    "sha256": "7e253e416329aaef8159a6c766d2003c8ce1df0df1acfe3aaad4678eaabf8d8b"
+   },
+   "seconds": 1.08
+  },
+  "bm_fable/flour-sack-drop": {
+   "ogg": {
+    "file": "bm_fable/flour-sack-drop.ogg",
+    "bytes": 4469,
+    "sha256": "c65742a1bf04b9f7a8829c41c63578bc01755ef5295aa52794d1db8192f0dced"
+   },
+   "mp3": {
+    "file": "bm_fable/flour-sack-drop.mp3",
+    "bytes": 6336,
+    "sha256": "de97e4b390b96debd451ebfc90ec4a385af4afdd0c34975bcdd3a4f0365b5302"
+   },
+   "seconds": 1.584
+  },
+  "bm_fable/drop-boss": {
+   "ogg": {
+    "file": "bm_fable/drop-boss.ogg",
+    "bytes": 3152,
+    "sha256": "2458a86130fc992e8940f7489b4c6dc5194cf9d73cc8ef9a3f7d1485d4f8a013"
+   },
+   "mp3": {
+    "file": "bm_fable/drop-boss.mp3",
+    "bytes": 4416,
+    "sha256": "b0cabaa632ee3f4e5d5dbf40210158bc70ed3d5a3975d01ee3869abaefbc716d"
+   },
+   "seconds": 1.104
+  }
+ }
+}

@@ -1,0 +1,729 @@
+{
+ "schema": "avioweave-radio-chatter-location",
+ "version": 1,
+ "id": "front-royal-kfrr",
+ "title": "Front Royal-Warren County Airport, Virginia (real FAA data, worked example)",
+ "fictional": false,
+ "notes": "Real facts from public FAA data (see SOURCES.md), current for the chart cycle noted there. Not for navigation: check the current Chart Supplement before flying. The Pumpkin Drop event is fiction.",
+ "airport": {
+  "ident": "KFRR",
+  "name": "Front Royal-Warren County Airport",
+  "callName": "Front Royal",
+  "position": {
+   "lat": 38.917512,
+   "lon": -78.253373
+  },
+  "elevationFt": 704,
+  "magVarWest": 10,
+  "towered": false,
+  "patternAltitudeFt": 1700,
+  "attended": {
+   "open": "0800",
+   "close": "1700"
+  },
+  "fuel": [
+   "100LL"
+  ],
+  "parking": "main ramp",
+  "lighting": "Medium intensity runway edge lights, turned on by keying the mic on the CTAF",
+  "prevailingWindDir": 270,
+  "calmRunway": "28",
+  "remarks": [
+   "Glider operations on and in the vicinity of the airport",
+   "Parachute operations on and in the vicinity of the airport",
+   "Deer and geese on and in the vicinity of the airport",
+   "Noise abatement procedures in effect"
+  ],
+  "runways": [
+   {
+    "lengthFt": 3008,
+    "widthFt": 75,
+    "surface": "asphalt",
+    "ends": [
+     {
+      "id": "10",
+      "headingMag": 97,
+      "pattern": "left",
+      "threshold": {
+       "lat": 38.917278,
+       "lon": -78.25865
+      },
+      "note": "Right traffic for gyrocopters, ultralights and gliders"
+     },
+     {
+      "id": "28",
+      "headingMag": 277,
+      "pattern": "left",
+      "threshold": {
+       "lat": 38.917746,
+       "lon": -78.248097
+      },
+      "note": "Right traffic for gyrocopters, ultralights and gliders"
+     }
+    ]
+   }
+  ]
+ },
+ "frequencies": {
+  "ctaf": 123.0,
+  "unicom": 123.0,
+  "awos": {
+   "mhz": 121.85,
+   "type": "AWOS-3"
+  },
+  "approach": {
+   "mhz": 120.45,
+   "callName": "Potomac Approach"
+  }
+ },
+ "nearbyFields": [
+  {
+   "ident": "KOKV",
+   "callName": "Winchester",
+   "position": {
+    "lat": 39.143536,
+    "lon": -78.144447
+   },
+   "awos": 124.85,
+   "awosType": "AWOS-3PT"
+  },
+  {
+   "ident": "KLUA",
+   "callName": "Luray",
+   "position": {
+    "lat": 38.666718,
+    "lon": -78.500838
+   },
+   "awos": 118.275,
+   "awosType": "AWOS-3"
+  }
+ ],
+ "airspace": [
+  {
+   "id": "SHEN",
+   "kind": "park",
+   "callName": "Shenandoah National Park",
+   "shape": {
+    "type": "polygon",
+    "points": [
+     {
+      "lat": 38.6038,
+      "lon": -78.4038
+     },
+     {
+      "lat": 38.6458,
+      "lon": -78.3339
+     },
+     {
+      "lat": 38.6585,
+      "lon": -78.365
+     },
+     {
+      "lat": 38.6625,
+      "lon": -78.3425
+     },
+     {
+      "lat": 38.6811,
+      "lon": -78.3433
+     },
+     {
+      "lat": 38.6952,
+      "lon": -78.3282
+     },
+     {
+      "lat": 38.6965,
+      "lon": -78.3469
+     },
+     {
+      "lat": 38.6778,
+      "lon": -78.3747
+     },
+     {
+      "lat": 38.6921,
+      "lon": -78.3995
+     },
+     {
+      "lat": 38.6951,
+      "lon": -78.3915
+     },
+     {
+      "lat": 38.7121,
+      "lon": -78.3992
+     },
+     {
+      "lat": 38.7197,
+      "lon": -78.3925
+     },
+     {
+      "lat": 38.7075,
+      "lon": -78.3894
+     },
+     {
+      "lat": 38.7104,
+      "lon": -78.3808
+     },
+     {
+      "lat": 38.7197,
+      "lon": -78.3822
+     },
+     {
+      "lat": 38.7547,
+      "lon": -78.3486
+     },
+     {
+      "lat": 38.7586,
+      "lon": -78.327
+     },
+     {
+      "lat": 38.7704,
+      "lon": -78.3307
+     },
+     {
+      "lat": 38.7733,
+      "lon": -78.3585
+     },
+     {
+      "lat": 38.7937,
+      "lon": -78.3496
+     },
+     {
+      "lat": 38.8207,
+      "lon": -78.3199
+     },
+     {
+      "lat": 38.8135,
+      "lon": -78.313
+     },
+     {
+      "lat": 38.7988,
+      "lon": -78.3194
+     },
+     {
+      "lat": 38.8111,
+      "lon": -78.2911
+     },
+     {
+      "lat": 38.8044,
+      "lon": -78.2687
+     },
+     {
+      "lat": 38.7825,
+      "lon": -78.276
+     },
+     {
+      "lat": 38.7709,
+      "lon": -78.2589
+     },
+     {
+      "lat": 38.7823,
+      "lon": -78.2473
+     },
+     {
+      "lat": 38.782,
+      "lon": -78.216
+     },
+     {
+      "lat": 38.7953,
+      "lon": -78.197
+     },
+     {
+      "lat": 38.8066,
+      "lon": -78.1911
+     },
+     {
+      "lat": 38.8351,
+      "lon": -78.2122
+     },
+     {
+      "lat": 38.8721,
+      "lon": -78.2085
+     },
+     {
+      "lat": 38.877,
+      "lon": -78.2173
+     },
+     {
+      "lat": 38.8949,
+      "lon": -78.2092
+     },
+     {
+      "lat": 38.897,
+      "lon": -78.1962
+     },
+     {
+      "lat": 38.9046,
+      "lon": -78.2045
+     },
+     {
+      "lat": 38.9066,
+      "lon": -78.1903
+     },
+     {
+      "lat": 38.8931,
+      "lon": -78.19
+     },
+     {
+      "lat": 38.8973,
+      "lon": -78.1811
+     },
+     {
+      "lat": 38.8881,
+      "lon": -78.1707
+     },
+     {
+      "lat": 38.8779,
+      "lon": -78.192
+     },
+     {
+      "lat": 38.8506,
+      "lon": -78.1976
+     },
+     {
+      "lat": 38.8462,
+      "lon": -78.15
+     },
+     {
+      "lat": 38.8162,
+      "lon": -78.1619
+     },
+     {
+      "lat": 38.805,
+      "lon": -78.1513
+     },
+     {
+      "lat": 38.79,
+      "lon": -78.1694
+     },
+     {
+      "lat": 38.7848,
+      "lon": -78.1604
+     },
+     {
+      "lat": 38.7852,
+      "lon": -78.171
+     },
+     {
+      "lat": 38.7701,
+      "lon": -78.158
+     },
+     {
+      "lat": 38.7548,
+      "lon": -78.1649
+     },
+     {
+      "lat": 38.7516,
+      "lon": -78.1552
+     },
+     {
+      "lat": 38.7416,
+      "lon": -78.1796
+     },
+     {
+      "lat": 38.7516,
+      "lon": -78.1907
+     },
+     {
+      "lat": 38.7589,
+      "lon": -78.186
+     },
+     {
+      "lat": 38.7589,
+      "lon": -78.1943
+     },
+     {
+      "lat": 38.7461,
+      "lon": -78.2572
+     },
+     {
+      "lat": 38.7259,
+      "lon": -78.2599
+     },
+     {
+      "lat": 38.7079,
+      "lon": -78.2418
+     },
+     {
+      "lat": 38.6923,
+      "lon": -78.2819
+     },
+     {
+      "lat": 38.6854,
+      "lon": -78.2762
+     },
+     {
+      "lat": 38.692,
+      "lon": -78.2688
+     },
+     {
+      "lat": 38.6726,
+      "lon": -78.2636
+     },
+     {
+      "lat": 38.6743,
+      "lon": -78.2485
+     },
+     {
+      "lat": 38.6655,
+      "lon": -78.2462
+     },
+     {
+      "lat": 38.6679,
+      "lon": -78.2592
+     },
+     {
+      "lat": 38.6535,
+      "lon": -78.2723
+     },
+     {
+      "lat": 38.6469,
+      "lon": -78.2501
+     },
+     {
+      "lat": 38.6324,
+      "lon": -78.2497
+     },
+     {
+      "lat": 38.6328,
+      "lon": -78.2585
+     },
+     {
+      "lat": 38.6,
+      "lon": -78.2707
+     }
+    ]
+   },
+   "floorFt": 0,
+   "ceilingFt": 2000,
+   "altitudeRef": "AGL",
+   "note": "Northern district only, simplified from the NPS boundary. AC 91-36D asks pilots to stay at least 2,000 ft above the ground over national parks; this is advice, not a rule."
+  },
+  {
+   "id": "IAD-MODE-C",
+   "kind": "mode-c",
+   "callName": "the Dulles Mode C veil",
+   "shape": {
+    "type": "circle",
+    "center": {
+     "lat": 38.947464,
+     "lon": -77.459931
+    },
+    "radiusNm": 30
+   },
+   "floorFt": 0,
+   "ceilingFt": 10000,
+   "note": "30 nm Mode C veil (14 CFR 91.215); reaches the east edge of the county, not the field."
+  },
+  {
+   "id": "DC-CLASS-B-4500",
+   "kind": "class-b",
+   "callName": "the Washington Class Bravo",
+   "shape": {
+    "type": "polygon",
+    "points": [
+     {
+      "lat": 38.722,
+      "lon": -77.636
+     },
+     {
+      "lat": 38.651,
+      "lon": -77.692
+     },
+     {
+      "lat": 38.691,
+      "lon": -77.758
+     },
+     {
+      "lat": 38.79,
+      "lon": -77.851
+     },
+     {
+      "lat": 38.909,
+      "lon": -77.893
+     },
+     {
+      "lat": 39.002,
+      "lon": -77.885
+     },
+     {
+      "lat": 39.088,
+      "lon": -77.847
+     },
+     {
+      "lat": 39.163,
+      "lon": -77.779
+     },
+     {
+      "lat": 39.22,
+      "lon": -77.688
+     },
+     {
+      "lat": 39.149,
+      "lon": -77.633
+     },
+     {
+      "lat": 39.106,
+      "lon": -77.701
+     },
+     {
+      "lat": 39.049,
+      "lon": -77.752
+     },
+     {
+      "lat": 38.985,
+      "lon": -77.781
+     },
+     {
+      "lat": 38.915,
+      "lon": -77.786
+     },
+     {
+      "lat": 38.805,
+      "lon": -77.741
+     }
+    ]
+   },
+   "floorFt": 4500,
+   "ceilingFt": 10000,
+   "note": "Nearest shelf of the Washington Tri-Area Class B (FAA ADDS geometry, simplified)."
+  },
+  {
+   "id": "DC-CLASS-B-2500",
+   "kind": "class-b",
+   "callName": "the Washington Class Bravo",
+   "shape": {
+    "type": "polygon",
+    "points": [
+     {
+      "lat": 39.15,
+      "lon": -77.303
+     },
+     {
+      "lat": 39.09,
+      "lon": -77.305
+     },
+     {
+      "lat": 39.135,
+      "lon": -77.451
+     },
+     {
+      "lat": 39.103,
+      "lon": -77.605
+     },
+     {
+      "lat": 39.033,
+      "lon": -77.69
+     },
+     {
+      "lat": 38.941,
+      "lon": -77.723
+     },
+     {
+      "lat": 38.847,
+      "lon": -77.697
+     },
+     {
+      "lat": 38.772,
+      "lon": -77.615
+     },
+     {
+      "lat": 38.735,
+      "lon": -77.467
+     },
+     {
+      "lat": 38.744,
+      "lon": -77.388
+     },
+     {
+      "lat": 38.773,
+      "lon": -77.316
+     },
+     {
+      "lat": 38.713,
+      "lon": -77.318
+     },
+     {
+      "lat": 38.686,
+      "lon": -77.432
+     },
+     {
+      "lat": 38.694,
+      "lon": -77.552
+     },
+     {
+      "lat": 38.734,
+      "lon": -77.659
+     },
+     {
+      "lat": 38.803,
+      "lon": -77.739
+     },
+     {
+      "lat": 38.881,
+      "lon": -77.78
+     },
+     {
+      "lat": 38.963,
+      "lon": -77.785
+     },
+     {
+      "lat": 39.042,
+      "lon": -77.756
+     },
+     {
+      "lat": 39.11,
+      "lon": -77.696
+     },
+     {
+      "lat": 39.159,
+      "lon": -77.608
+     },
+     {
+      "lat": 39.183,
+      "lon": -77.507
+     },
+     {
+      "lat": 39.18,
+      "lon": -77.401
+     }
+    ]
+   },
+   "floorFt": 2500,
+   "ceilingFt": 10000
+  },
+  {
+   "id": "DC-SFRA",
+   "kind": "sfra",
+   "callName": "the Washington special flight rules area",
+   "shape": {
+    "type": "circle",
+    "center": {
+     "lat": 38.859444,
+     "lon": -77.036389
+    },
+    "radiusNm": 30
+   },
+   "floorFt": 0,
+   "ceilingFt": 17999,
+   "note": "14 CFR 93.335: surface up to but not including FL180 within 30 nm of the DCA VOR/DME."
+  },
+  {
+   "id": "R-6608A",
+   "kind": "restricted",
+   "callName": "restricted area six six zero eight alfa",
+   "shape": {
+    "type": "polygon",
+    "points": [
+     {
+      "lat": 38.593,
+      "lon": -77.462
+     },
+     {
+      "lat": 38.586,
+      "lon": -77.568
+     },
+     {
+      "lat": 38.617,
+      "lon": -77.568
+     },
+     {
+      "lat": 38.631,
+      "lon": -77.539
+     },
+     {
+      "lat": 38.621,
+      "lon": -77.462
+     }
+    ]
+   },
+   "floorFt": 0,
+   "ceilingFt": 10000
+  }
+ ],
+ "landmarks": [
+  {
+   "callName": "Front Royal town",
+   "position": {
+    "lat": 38.924953,
+    "lon": -78.183426
+   }
+  },
+  {
+   "callName": "the Linden VOR",
+   "position": {
+    "lat": 38.854399,
+    "lon": -78.205558
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "pumpkin-drop",
+   "kind": "target-drop",
+   "fiction": true,
+   "callName": "Pumpkin Drop",
+   "coordinatorCallName": "Drop Boss",
+   "mhz": 122.9,
+   "target": {
+    "lat": 38.9168,
+    "lon": -78.2533
+   },
+   "runHeadingTrue": 267,
+   "rings": [
+    {
+     "name": "bullseye",
+     "radiusFt": 10
+    },
+    {
+     "name": "inner ring",
+     "radiusFt": 30
+    },
+    {
+     "name": "outer ring",
+     "radiusFt": 60
+    }
+   ],
+   "note": "Fiction: an annual-style fall event where pilots drop pumpkins on a ground target. The frequency (122.9, the MULTICOM frequency AIM Table 4-1-2 lists for temporary activities), the coordinator, the target spot and the rings are all made up."
+  }
+ ],
+ "traffic": {
+  "density": "normal",
+  "parachuteOps": true,
+  "mix": [
+   {
+    "weight": 5,
+    "prefix": "November",
+    "description": "high-wing",
+    "cockpit": "basic",
+    "patternKt": 80
+   },
+   {
+    "weight": 3,
+    "prefix": "November",
+    "description": "low-wing",
+    "cockpit": "glass",
+    "patternKt": 90
+   },
+   {
+    "weight": 2,
+    "prefix": "Experimental",
+    "description": "low-wing",
+    "cockpit": "basic",
+    "patternKt": 100
+   },
+   {
+    "weight": 1,
+    "prefix": "Glider",
+    "description": "glider",
+    "cockpit": "basic",
+    "patternKt": 55
+   },
+   {
+    "weight": 1,
+    "prefix": "November",
+    "description": "twin",
+    "cockpit": "advanced",
+    "patternKt": 110
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "note": "Location packs the demo offers. Add yours here, or load a location.json file from the demo page.",
+ "packs": [
+  { "id": "example-field", "title": "Example Field (fictional)", "default": true },
+  { "id": "front-royal-kfrr", "title": "Front Royal, Virginia (real FAA data, worked example)" }
+ ]
+}

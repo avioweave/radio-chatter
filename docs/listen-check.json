@@ -1,0 +1,360 @@
+{
+ "model": "small.en",
+ "only": "phrases",
+ "checked": 44,
+ "heard": 44,
+ "rows": [
+  {
+   "voice": "af_heart",
+   "token": "p-airspace-ahead",
+   "want": "Airspace ahead",
+   "heard": "Airspace ahead.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-altitude",
+   "want": "Altitude",
+   "heard": "Altitude",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-automated-weather-observation",
+   "want": "automated weather observation",
+   "heard": "Automated Weather Observation",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-autopilot",
+   "want": "Autopilot",
+   "heard": "Autopilot",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "bm_fable",
+   "token": "p-bullseye",
+   "want": "bullseye",
+   "heard": "Bullseye",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-caution-terrain",
+   "want": "Caution, terrain",
+   "heard": "Caution terrain.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "bm_fable",
+   "token": "p-drop-at-your-discretion",
+   "want": "drop at your discretion",
+   "heard": "Drop at your discretion.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-five-hundred",
+   "want": "Five hundred",
+   "heard": "500.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-good-airspeed-control-on-that-approach",
+   "want": "Good airspeed control on that approach",
+   "heard": "good airspeed control on that approach.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-good-job-that-was-a-smooth-one",
+   "want": "Good job, that was a smooth one",
+   "heard": "Good job, that was a smooth one.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-hold-on-we-have-not-done-the-run-up-yet",
+   "want": "Hold on, we have not done the run up yet",
+   "heard": "Hold on, we have not done the run-up yet.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-mayday-mayday-mayday",
+   "want": "Mayday, mayday, mayday",
+   "heard": "Mayday, Mayday, Mayday.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-mayday-mayday-mayday",
+   "want": "Mayday, mayday, mayday",
+   "heard": "Mayday, Mayday, Mayday.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "bf_emma",
+   "token": "p-mayday-mayday-mayday",
+   "want": "Mayday, mayday, mayday",
+   "heard": "Mayday, Mayday, Mayday.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "bm_fable",
+   "token": "p-mayday-mayday-mayday",
+   "want": "Mayday, mayday, mayday",
+   "heard": "Mayday, mayday, mayday.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-minimums",
+   "want": "Minimums",
+   "heard": "minimums",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-more-right-rudder-keep-the-ball-centered",
+   "want": "More right rudder, keep the ball centered",
+   "heard": "More right rudder, keep the ball centered.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-nice-landing-right-on-the-centerline",
+   "want": "Nice landing, right on the centerline",
+   "heard": "Nice landing right on the center line.",
+   "ratio": 0.99,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-pan-pan-pan-pan-pan-pan",
+   "want": "Pan pan, pan pan, pan pan",
+   "heard": "Pan pan pan pan pan pan",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-pan-pan-pan-pan-pan-pan",
+   "want": "Pan pan, pan pan, pan pan",
+   "heard": "Pan, pan, pan, pan, pan, pan, pan.",
+   "ratio": 0.92,
+   "ok": true
+  },
+  {
+   "voice": "bf_emma",
+   "token": "p-pan-pan-pan-pan-pan-pan",
+   "want": "Pan pan, pan pan, pan pan",
+   "heard": "Pan pan pan pan pan pan pan",
+   "ratio": 0.92,
+   "ok": true
+  },
+  {
+   "voice": "bm_fable",
+   "token": "p-pan-pan-pan-pan-pan-pan",
+   "want": "Pan pan, pan pan, pan pan",
+   "heard": "Pan pan pan pan pan pan pan",
+   "ratio": 0.92,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-remain-clear-of",
+   "want": "remain clear of",
+   "heard": "Remain clear of.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-remember-carburetor-heat-when-you-pull-the-power-back",
+   "want": "Remember carburetor heat when you pull the power back",
+   "heard": "Remember carburetor heat when you pull the power back.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-report-down-safely-on-this-frequency-if-able",
+   "want": "report down safely on this frequency if able",
+   "heard": "Report down safely on this frequency if able.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-right-rudder",
+   "want": "Right rudder",
+   "heard": "Wright-Rutter.",
+   "ratio": 0.8,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-say-souls-on-board-and-fuel-remaining",
+   "want": "say souls on board and fuel remaining",
+   "heard": "say souls on board and fuel remaining.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-say-the-airport-name-at-the-start-and-the-end-of-every-call",
+   "want": "Say the airport name at the start and the end of every call",
+   "heard": "Say the airport name at the start and the end of every call.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-say-the-runway-number-not-active-runway",
+   "want": "Say the runway number, not active runway",
+   "heard": "Say the runway number, not active runway.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-shallow-that-bank-no-steeper-than-thirty-degrees-in-the-pattern",
+   "want": "Shallow that bank, no steeper than thirty degrees in the pattern",
+   "heard": "Shallow that bank, no steeper than 30 degrees in the pattern.",
+   "ratio": 0.93,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-slow-down-taxi-no-faster-than-a-brisk-walk",
+   "want": "Slow down, taxi no faster than a brisk walk",
+   "heard": "Slow down, taxi no faster than a brisk walk.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-stay-on-the-centerline",
+   "want": "Stay on the centerline",
+   "heard": "Stay on the center line.",
+   "ratio": 0.98,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-step-on-the-ball-a-little-left-rudder",
+   "want": "Step on the ball, a little left rudder",
+   "heard": "Step on the ball, a little left rudder.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-terrain-terrain-pull-up",
+   "want": "Terrain, terrain, pull up",
+   "heard": "Terrain, terrain, pull up.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-that-approach-is-not-stable-go-around",
+   "want": "That approach is not stable, go around",
+   "heard": "That approach is not stable, go around.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-the-advice-is-two-thousand-feet-above-the-ground-or-higher",
+   "want": "the advice is two thousand feet above the ground or higher",
+   "heard": "The advice is 2,000 feet above the ground or higher.",
+   "ratio": 0.9,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-this-is-a-radio-broadcast-on-guard",
+   "want": "this is a radio broadcast on guard",
+   "heard": "This is a radio broadcast on guard.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-too-fast-for-flaps-slow-down-before-you-put-them-out",
+   "want": "Too fast for flaps, slow down before you put them out",
+   "heard": "Too fast for flaps, slow down before you put them out.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-traffic",
+   "want": "Traffic",
+   "heard": "Traffic.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-traffic-alert",
+   "want": "traffic alert",
+   "heard": "Traffic Alert",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "af_heart",
+   "token": "p-traffic-traffic",
+   "want": "Traffic, traffic",
+   "heard": "Traffic traffic.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-watch-the-wind-position-the-controls-for-it-while-we-taxi",
+   "want": "Watch the wind, position the controls for it while we taxi",
+   "heard": "Watch the wind, position the controls for it while we taxi.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-watch-your-airspeed",
+   "want": "Watch your airspeed",
+   "heard": "Watch your airspeed.",
+   "ratio": 1.0,
+   "ok": true
+  },
+  {
+   "voice": "am_michael",
+   "token": "p-you-skipped-the-before-landing-checklist",
+   "want": "You skipped the before landing checklist",
+   "heard": "You skip the Before Landing Checklist.",
+   "ratio": 0.96,
+   "ok": true
+  }
+ ]
+}

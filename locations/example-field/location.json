@@ -1,0 +1,110 @@
+{
+ "schema": "avioweave-radio-chatter-location",
+ "version": 1,
+ "id": "example-field",
+ "title": "Example Field (fictional demo airport)",
+ "fictional": true,
+ "notes": "Everything here is made up for the demo: names, identifiers, frequencies, runways, airspace and the event. The position is an empty spot on the map so distances work. Not for navigation.",
+ "airport": {
+  "ident": "XEXF",
+  "name": "Example Field",
+  "callName": "Example Field",
+  "position": { "lat": 41.2, "lon": -99.6 },
+  "elevationFt": 2350,
+  "magVarWest": -7,
+  "towered": false,
+  "patternAltitudeFt": 3350,
+  "attended": { "open": "0700", "close": "1900" },
+  "fuel": ["100LL"],
+  "parking": "east ramp",
+  "lighting": "Pilot-controlled runway lights on the CTAF",
+  "prevailingWindDir": 340,
+  "calmRunway": "34",
+  "remarks": ["Birds in the vicinity of the airport"],
+  "runways": [
+   {
+    "lengthFt": 4200,
+    "widthFt": 75,
+    "surface": "asphalt",
+    "ends": [
+     { "id": "16", "headingMag": 160, "pattern": "left", "threshold": { "lat": 41.2087, "lon": -99.6036 } },
+     { "id": "34", "headingMag": 340, "pattern": "right", "threshold": { "lat": 41.1913, "lon": -99.5964 } }
+    ]
+   }
+  ]
+ },
+ "frequencies": {
+  "ctaf": 122.725,
+  "unicom": 122.725,
+  "awos": { "mhz": 119.025, "type": "AWOS-3" },
+  "approach": { "mhz": 125.35, "callName": "Example Approach" }
+ },
+ "nearbyFields": [
+  { "ident": "XMPH", "callName": "Maple Hill", "position": { "lat": 41.38, "lon": -99.42 }, "awos": 118.575, "awosType": "AWOS-3" },
+  { "ident": "XPNV", "callName": "Pine Valley", "position": { "lat": 41.02, "lon": -99.85 } }
+ ],
+ "airspace": [
+  {
+   "id": "R-DEMO-1",
+   "kind": "restricted",
+   "callName": "the North Range restricted area",
+   "shape": { "type": "polygon", "points": [
+    { "lat": 41.36, "lon": -99.75 }, { "lat": 41.36, "lon": -99.52 }, { "lat": 41.46, "lon": -99.52 }, { "lat": 41.46, "lon": -99.75 }
+   ] },
+   "floorFt": 0,
+   "ceilingFt": 12000,
+   "note": "Fictional restricted area, active all the time in the demo."
+  },
+  {
+   "id": "PARK-DEMO",
+   "kind": "park",
+   "callName": "Pine Hollow Park",
+   "shape": { "type": "circle", "center": { "lat": 41.08, "lon": -99.72 }, "radiusNm": 4 },
+   "floorFt": 0,
+   "ceilingFt": 2000,
+   "altitudeRef": "AGL",
+   "note": "Fictional park: the instructor reminds you of the 2,000 ft above-ground advice."
+  },
+  {
+   "id": "C-DEMO",
+   "kind": "class-c",
+   "callName": "Lakeside Charlie airspace",
+   "shape": { "type": "circle", "center": { "lat": 41.22, "lon": -99.1 }, "radiusNm": 10 },
+   "floorFt": 3600,
+   "ceilingFt": 6400
+  }
+ ],
+ "landmarks": [
+  { "callName": "the grain elevator", "position": { "lat": 41.26, "lon": -99.66 } },
+  { "callName": "the river bridge", "position": { "lat": 41.14, "lon": -99.52 } },
+  { "callName": "the quarry", "position": { "lat": 41.27, "lon": -99.5 } }
+ ],
+ "events": [
+  {
+   "id": "flour-drop",
+   "kind": "target-drop",
+   "fiction": true,
+   "callName": "Flour Sack Drop",
+   "coordinatorCallName": "Drop Boss",
+   "mhz": 122.9,
+   "target": { "lat": 41.2, "lon": -99.594 },
+   "runHeadingTrue": 333,
+   "rings": [
+    { "name": "bullseye", "radiusFt": 10 },
+    { "name": "inner ring", "radiusFt": 30 },
+    { "name": "outer ring", "radiusFt": 60 }
+   ],
+   "note": "Made-up fly-in contest: drop a small flour sack on a painted target beside the runway."
+  }
+ ],
+ "traffic": {
+  "density": "normal",
+  "mix": [
+   { "weight": 5, "prefix": "November", "description": "high-wing", "cockpit": "basic", "patternKt": 80 },
+   { "weight": 3, "prefix": "November", "description": "low-wing", "cockpit": "glass", "patternKt": 90 },
+   { "weight": 2, "prefix": "Experimental", "description": "low-wing", "cockpit": "basic", "patternKt": 100 },
+   { "weight": 1, "prefix": "November", "description": "twin", "cockpit": "advanced", "patternKt": 110 },
+   { "weight": 1, "prefix": "Helicopter", "description": "helicopter", "cockpit": "basic", "patternKt": 60 }
+  ]
+ }
+}
