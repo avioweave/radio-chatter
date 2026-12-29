@@ -33,10 +33,15 @@ export function literalWordsOf(template) {
   return words(bare.replace(/[^A-Za-z0-9' -]/g, ' ')).tokens;
 }
 
-/** Fill a template. Throws when a slot is missing, so a broken call never reaches the air half-said. */
+/**
+ * Fill a template. Throws when a slot is missing, so a broken call never reaches the air half-said.
+ * Returns { text, tokens, breaks }: breaks are token positions where the speaker pauses (a comma or a full stop in
+ * the template), so the voice player can join the words between them without gaps and pause only there.
+ */
 export function fill(template, slots = {}) {
   const textParts = [];
   const tokens = [];
+  const breaks = new Set();
   const src = String(template);
   // Split into literal / slot / phrase pieces in order.
   const re = /\{([a-zA-Z][a-zA-Z0-9]*)\}|\[\[([^\]]+)\]\]/g;
@@ -44,7 +49,10 @@ export function fill(template, slots = {}) {
   const literal = (s) => {
     if (!s) return;
     textParts.push(s);
-    tokens.push(...words(s.replace(/[^A-Za-z0-9' -]/g, ' ')).tokens);
+    for (const piece of s.split(/([,.!?;:])/)) {
+      if (/^[,.!?;:]$/.test(piece)) { if (tokens.length) breaks.add(tokens.length); continue; }
+      tokens.push(...words(piece.replace(/[^A-Za-z0-9' -]/g, ' ')).tokens);
+    }
   };
   while ((m = re.exec(src))) {
     literal(src.slice(last, m.index));
@@ -63,7 +71,7 @@ export function fill(template, slots = {}) {
   }
   literal(src.slice(last));
   const text = textParts.join('').replace(/\s+/g, ' ').replace(/\s+([,.!?])/g, '$1').replace(/,\s*,/g, ',').trim();
-  return { text: text.charAt(0).toUpperCase() + text.slice(1), tokens };
+  return { text: text.charAt(0).toUpperCase() + text.slice(1), tokens, breaks: [...breaks].filter((b) => b > 0 && b < tokens.length).sort((a, b) => a - b) };
 }
 
 let serial = 0;
@@ -75,6 +83,6 @@ let serial = 0;
  *   speaker  - { id, callsign?, voice? } so one aircraft keeps one voice
  */
 export function makeCall({ kind, role, channel, speaker = {}, template, slots, priority = 0, meta = {} }) {
-  const { text, tokens } = fill(template, slots);
-  return { id: ++serial, kind, role, channel, speaker, text, tokens, priority, meta };
+  const { text, tokens, breaks } = fill(template, slots);
+  return { id: ++serial, kind, role, channel, speaker, text, tokens, breaks, priority, meta };
 }

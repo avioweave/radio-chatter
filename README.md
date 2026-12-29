@@ -107,7 +107,8 @@ Every call is a plain object:
   tokens: ['l-e', ..., 'traffic', 'november', '1', '2', '3', 'alfa', 'bravo', 'left', 'downwind', ...], priority: 0, meta: {...} }
 ```
 
-`text` goes in a transcript; `tokens` are the clip ids the player strings together.
+`text` goes in a transcript; `tokens` are the words the player voices, and `breaks` the token positions where the
+speaker pauses (the template's commas). The player covers each stretch between pauses with the fewest phrase clips.
 
 ### The pieces
 
@@ -124,8 +125,8 @@ Every call is a plain object:
 | `cockpit.js` | Callouts and tones fitted to the airplane: `basic` (stall horn only), `glass` (traffic, terrain, autopilot tone, altitude alert), `advanced` (adds gear horn, "five hundred", "minimums"). |
 | `instructor.js` | Coaching rules on the flight state (airspeed, rudder, pattern altitude, bank, checklist, flaps, carb heat, unstable approach, taxi speed, wind, centerline, praise) and on your radio calls (airport name at both ends, runway numbers, missed leg calls), with cooldowns so it doesn't nag. |
 | `scheduler.js` | Ambient traffic: aircraft fly pattern work, arrivals, departures and wind checks and announce each step; one transmission at a time per frequency with human gaps; stale position reports are dropped; quiet stretches; the AWOS loops; replies to the player (and the player can be stepped on). |
-| `audio.js` | Web Audio player: strings clips together, radio band-limiting and a little distortion, hiss while the mic is keyed, a squelch tail at the end, synthesized cockpit tones, and the browser's own speech as a fallback when no clips are present. |
-| `vocabulary.js`, `voices.js` | The core clip list and which voice says what. |
+| `audio.js`, `chunks.js` | Web Audio player: covers each phrase with the fewest clips and joins them with short crossfades, pauses at commas, radio band-limiting and a little distortion, hiss while the mic is keyed, a squelch tail at the end, synthesized cockpit tones, and the browser's own speech as a fallback when no clips are present. |
+| `inventory.js`, `vocabulary.js`, `voices.js` | Which sentences the speech model reads and which runs of words are cut from them as clips; the word list; which voice says what. |
 
 ## Voices
 
@@ -139,22 +140,47 @@ playback is instant, works without a network speech service and sounds the same 
 | `bf_emma` | UK English, female | pilots, unicom |
 | `bm_fable` | UK English, male | pilots, event coordinator |
 
-There are two kinds of clips:
+### How speech is put together
 
-1. **Fixed phrases** for set lines ("say souls on board and fuel remaining", "you skipped the before landing
-   checklist", "traffic, traffic"), rendered once each for the voice of the role that says them.
-2. **Words** for everything that changes: digits, the phonetic alphabet, counting words, and common radio words.
-   Dynamic calls (any callsign, runway, altitude, frequency) are assembled word by word.
+A transmission is played from a few **phrase clips**, not one clip per word. Version 0.1 joined single words, each
+read on its own with its own full stop and silence, which sounded like a robot reading one word at a time.
 
-Place names come from the location pack's `voices/` folder. If a pack has no clip for a name, each word is spoken
-from the core words when possible and the rest is spelled letter by letter.
+1. **Clips are cut from whole sentences.** The speech model reads each template as a full sentence (filled with
+   made-up sample values), and the fixed runs of words are cut out of it using the model's own word timings:
+   "traffic", "left downwind runway", "taxiing to runway", "full stop", "can I get the fuel truck when I land".
+   Slots with a short fixed list of values (left/right, full stop/touch and go/low approach, turn left/right) are
+   read with each value and cut together with the words around them.
+2. **Numbers and callsigns are read in context too.** Runway numbers ("two eight", said after "runway"),
+   altitudes ("three thousand" + "five hundred"), distances ("ten miles"), clock positions, wind ("two seven zero" +
+   "at eight" + "gusts one eight") come from sentences of that shape. Digits and phonetic letters are cut from
+   spelled-out sequences in two forms: inside a sequence (no falling pitch) and at its end. A callsign is
+   "November" + digits in the inside form + the last letter in the end form.
+3. **The player picks the fewest clips.** `src/chunks.js` splits a call at its commas (the template's own pauses),
+   then covers each phrase with the fewest clips, preferring the inside or end form by position. Inside a phrase the
+   clips overlap by 12 ms with matching fades; a short pause (about 150 ms, varied a little) falls only at commas.
+   The radio effect, hiss and squelch tail are unchanged.
+4. **Nothing is spelled letter by letter.** If a call has a word no clip covers (for example a place name in a
+   location file you load yourself, without its `voices/` folder), the browser's own voice reads that whole call.
+   The tests fail if any call the library makes has a word the clips don't cover.
+
+Fixed lines ("say souls on board and fuel remaining", "traffic, traffic") are cut whole, for the voice of the role
+that says them. Place names come from the location pack's `voices/` folder, one clip per full name.
 
 Clips are mono Ogg Opus with an MP3 copy for browsers without Opus. To re-render (Python with `kokoro`,
 `soundfile` and ffmpeg):
 
 ```
-node scripts/build-voice-list.mjs                       # scripts/voice-tokens.json from the templates
-CUDA_VISIBLE_DEVICES= python scripts/render_voices.py    # audio/<voice>/<token>.ogg|mp3 + audio/manifest.json
+node scripts/build-voice-list.mjs                       # scripts/voice-tokens.json: the sentences and cuts
+CUDA_VISIBLE_DEVICES= python scripts/render_voices.py    # audio/<voice>/<clip>.ogg|mp3 + audio/manifest.json
+node scripts/coverage.mjs                               # every call covered? clips per call
+```
+
+To hear whole calls the way the player joins them, and check them with a speech recognizer:
+
+```
+node scripts/plan-calls.mjs pick calls.json 24          # random full calls, 24 per voice
+node scripts/plan-calls.mjs new calls.json timeline.json
+python scripts/mix_calls.py timeline.json out/ --whisper small.en --pitch   # WAVs + word error rate
 ```
 
 ## Tests
@@ -167,7 +193,7 @@ node test/browser.mjs http://127.0.0.1:PORT/ docs/screenshots   # the demo in he
 The unit tests cover number and callsign phrasing, template filling, schema validation of every pack, the
 no-real-places-in-core check, scheduler spacing and no overlap at every traffic level, quiet stretches, replies to
 the player, emergency states, airspace geometry, event scoring, cockpit fitting, instructor rules, and that every
-token any call produces is a clip in the vocabulary. The browser test drives every button with both packs, loads
+word any call produces is covered by the rendered clips (no spelled letters, fewer clips than words). The browser test drives every button with both packs, loads
 your own location file, checks there is no page scrolling at 1440x760 and 1280x700 and nothing drawn over the
 scene, and decodes one real clip.
 
@@ -178,7 +204,7 @@ index.html, demo/          the demo page (scene.js draws the airport; main.js wi
 src/                       the library (index.js exports everything; VERSION lives here)
 locations/                 location packs (index.json lists them for the demo)
 audio/                     core voice clips + manifest.json
-scripts/                   build-voice-list.mjs, render_voices.py
+scripts/                   build-voice-list.mjs, render_voices.py, coverage.mjs, plan-calls.mjs, mix_calls.py
 test/                      unit tests (*.test.mjs) and the browser test
 docs/                      INTEGRATION.md, MAKE-YOUR-OWN-LOCATION.md, SOURCES.md, screenshots, social preview
 CHANGELOG.md               what changed in each release

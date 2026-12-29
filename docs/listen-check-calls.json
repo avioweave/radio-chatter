@@ -1,0 +1,807 @@
+{
+ "note": "Whole-call listening check: 96 random calls (24 per voice) from scripts/plan-calls.mjs pick (seeded), joined the way the player joins them and transcribed by faster-whisper small.en (scripts/mix_calls.py). 'before' = the 0.1.1 word clips with 35 ms gaps; 'after' = the 0.2.0 phrase clips.",
+ "before": {
+  "small.en": {
+   "words": 1623,
+   "errors": 113,
+   "wer": 0.0696,
+   "af_heart": 0.0433,
+   "am_michael": 0.0558,
+   "bf_emma": 0.1259,
+   "bm_fable": 0.0476
+  },
+  "calls": 96,
+  "clipsPerCall": 15.3,
+  "gaps60PerCall": 17.0,
+  "silenceShare": 0.295,
+  "secondsPerWord": 0.661,
+  "medianJoinPitchJump": 1.7
+ },
+ "after": {
+  "small.en": {
+   "words": 1623,
+   "errors": 91,
+   "wer": 0.0561,
+   "af_heart": 0.028,
+   "am_michael": 0.0711,
+   "bf_emma": 0.0961,
+   "bm_fable": 0.0251
+  },
+  "calls": 96,
+  "clipsPerCall": 9.99,
+  "gaps60PerCall": 5.62,
+  "silenceShare": 0.222,
+  "secondsPerWord": 0.414,
+  "medianJoinPitchJump": 1.0
+ },
+ "rows": [
+  {
+   "text": "Front Royal traffic, November six three eight one bravo, short final runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, November 6-3-8-1 Bravo.  Short final runway 28, Front Royal.",
+   "errors": 0,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, Glider two two eight eight november, left downwind runway two eight, full stop, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, glider 2288 November.  Left downwind runway 28, full stop, Front Royal.",
+   "errors": 0,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, Glider two two eight eight november, leaving the ramp, taxiing to runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, glider 2288 November, leaving the ramp, taxiing to runway 28, Front  Royal.",
+   "errors": 0,
+   "words": 19,
+   "clips": 11
+  },
+  {
+   "text": "Altimeter three zero one four",
+   "voice": "af_heart",
+   "heard": "Altimeter 3014",
+   "errors": 0,
+   "words": 5,
+   "clips": 3
+  },
+  {
+   "text": "Temperature zero, dew point minus eleven",
+   "voice": "af_heart",
+   "heard": "Temperature 0, dew point minus 11.",
+   "errors": 2,
+   "words": 6,
+   "clips": 5
+  },
+  {
+   "text": "Front Royal traffic, November one niner zulu bravo, clear of runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, November 1, Niner Zulu Bravo, clear of runway 28, Front Royal.",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Front Royal traffic, Experimental eight five five niner six, short final runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, experimental 8-5-5-9-6, short final runway 28, Front Royal.",
+   "errors": 0,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, jump plane Experimental one eight three alfa golf, two minutes to jumpers away over the field, one zero thousand, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal. Traffic. Jump plane. Experimental 183. Alpha. Golf. Two minutes to jumpers away  over the field. One zero thousand. Front Royal.",
+   "errors": 0,
+   "words": 24,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, November niner one seven seven six, clear of runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, November 9, 1776, clear of runway 28, Front Royal.",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, Experimental seven two eight four whiskey, taxiing to runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, experimental 7284 whiskey, taxiing to runway 28, Front Royal.",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, Experimental seven one one one, clear of runway three four, Example Field",
+   "voice": "af_heart",
+   "heard": "Example field, traffic, experimental 7111, clear of runway 34, example field.",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field automated weather observation, one seven one niner zulu",
+   "voice": "af_heart",
+   "heard": "Example field, automated weather observation, 1719 Zulu.",
+   "errors": 0,
+   "words": 10,
+   "clips": 5
+  },
+  {
+   "text": "Front Royal traffic, November one niner zulu bravo, short final runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, November 1, Niner Zulu Bravo, short final runway 28, Front Royal.",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Four seven five, the sock is showing about two three zero at niner, most of us are using runway two eight",
+   "voice": "af_heart",
+   "heard": "475, the SOC is showing about 230 at Niner. Most of us are using runway 28.",
+   "errors": 1,
+   "words": 21,
+   "clips": 8
+  },
+  {
+   "text": "Front Royal traffic, Glider two two eight eight november, midfield left downwind runway two eight, touch and go, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, glider 2288 November.  Midfield left downwind runway 28, touch and go.  Front Royal.",
+   "errors": 0,
+   "words": 20,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, Experimental seven one one one, departing runway three four, remaining in the pattern, Example Field",
+   "voice": "af_heart",
+   "heard": "Example field, traffic, experimental 7-1-1-1, departing runway 3-4, remaining in the pattern.  Example field.",
+   "errors": 0,
+   "words": 18,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, Glider two two eight eight november, clear of runway two eight, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, glider 2288 November, clear of runway 28, Front Royal.",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal unicom, November niner one seven seven six, ten miles north, request airport advisory",
+   "voice": "af_heart",
+   "heard": "Front Royal, CUNICOM, November 9, 1776, 10 miles north, request airport advisory.",
+   "errors": 3,
+   "words": 15,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, November niner one seven seven six, midfield left downwind runway two eight, full stop, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, November 9, 1776, midfield left downwind runway 28, full stop, Front Royal.",
+   "errors": 0,
+   "words": 19,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, November four seven romeo x-ray, departing runway three four, departing the pattern to the south climbing to seven thousand five hundred, Example Field",
+   "voice": "af_heart",
+   "heard": "Example field, traffic, November 4, 7, Romeo X-ray.  Departing runway 34, departing the pattern to the south.  Climbing to 7,500, example field.",
+   "errors": 3,
+   "words": 26,
+   "clips": 15
+  },
+  {
+   "text": "Front Royal traffic, November seven five five niner eight, left downwind runway two eight, full stop, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, November 7, 559 or 8, left downwind runway 28, full stop, Front  Royal.",
+   "errors": 1,
+   "words": 18,
+   "clips": 12
+  },
+  {
+   "text": "Example Field traffic, November five three seven foxtrot, final runway three four, full stop, Example Field",
+   "voice": "af_heart",
+   "heard": "Example field, traffic, November 537, Foxtrot.  Final runway 34, full stop.  Example field.",
+   "errors": 0,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, November five three seven foxtrot, clear of runway three four, Example Field",
+   "voice": "af_heart",
+   "heard": "Example field, traffic, November 537, Foxtrot.  Clear of runway 34, example field.",
+   "errors": 0,
+   "words": 15,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, Glider niner seven one six three, left downwind runway two eight, full stop, Front Royal",
+   "voice": "af_heart",
+   "heard": "Front Royal, traffic, glider 907163, left downwind runway 28, full stop, Front Royal.",
+   "errors": 1,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, November seven two three juliett victor, right downwind runway three four, touch and go, Example Field",
+   "voice": "am_michael",
+   "heard": "Example field traffic November seven two three Juliet Victor right downwind runway three four touch and go example field",
+   "errors": 0,
+   "words": 19,
+   "clips": 11
+  },
+  {
+   "text": "Three alfa bravo, squawk seven seven zero zero",
+   "voice": "am_michael",
+   "heard": "3 alpha bravo squawk 7700",
+   "errors": 0,
+   "words": 8,
+   "clips": 8
+  },
+  {
+   "text": "Front Royal traffic, November eight one seven five quebec, short final runway two eight, Front Royal",
+   "voice": "am_michael",
+   "heard": "FRONT ROYAL, TRAFFIC, November 8, 175, KABEK, SHORT FINAL RUNWAY 2-8, FRONT ROYAL",
+   "errors": 1,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, November five one niner eight foxtrot, departing runway two eight, departing the pattern to the south climbing to six thousand five hundred, Front Royal",
+   "voice": "am_michael",
+   "heard": "Front Royal, traffic, November 519 or 8 Foxtrot.  Departing runway 28, departing the pattern to the south,  climbing to 6500, Front Royal.",
+   "errors": 4,
+   "words": 27,
+   "clips": 15
+  },
+  {
+   "text": "Experimental two tango foxtrot, Three alfa bravo, I have you in sight, I will follow you",
+   "voice": "am_michael",
+   "heard": "Experimental 2 tango foxtrot, 3 alpha bravo.  I have you in sight, I will follow you.",
+   "errors": 0,
+   "words": 16,
+   "clips": 9
+  },
+  {
+   "text": "November one two three alfa bravo, Potomac Approach, go ahead",
+   "voice": "am_michael",
+   "heard": "November 1, 2, 3, Alfa Bravo.  Potomac approach, go ahead.",
+   "errors": 0,
+   "words": 10,
+   "clips": 7
+  },
+  {
+   "text": "Thanks, One six golf",
+   "voice": "am_michael",
+   "heard": "Thanks, 1-6, Golf.",
+   "errors": 0,
+   "words": 4,
+   "clips": 3
+  },
+  {
+   "text": "Front Royal traffic, November three seven romeo zulu, left downwind runway two eight, full stop, Front Royal",
+   "voice": "am_michael",
+   "heard": "FRONT ROYAL, TRAFFIC, November 3, 7, ROMEO ZULO  LEFT DOWN WIND RUNWAY 2, 8, FULL STOP FRONT ROYAL",
+   "errors": 3,
+   "words": 17,
+   "clips": 11
+  },
+  {
+   "text": "Example Field unicom, November one two three alfa bravo, inbound, request fuel, top off with one hundred low lead",
+   "voice": "am_michael",
+   "heard": "Example field, UNICOM, November 1, 2, 3, alpha bravo.  Inbound, request fuel, top off with 100 low lead.",
+   "errors": 2,
+   "words": 19,
+   "clips": 10
+  },
+  {
+   "text": "Watch your airspeed, you are ten knots slow, nose down a little",
+   "voice": "am_michael",
+   "heard": "Watch your airspeed, you are 10 not slow, nose down a little.",
+   "errors": 3,
+   "words": 12,
+   "clips": 5
+  },
+  {
+   "text": "Example Field traffic, November two niner five five zulu, clear of runway three four, Example Field",
+   "voice": "am_michael",
+   "heard": "Example field traffic November two nine or five five Zulu clear of runway three four example field",
+   "errors": 1,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, November three two juliett papa, right base runway three four, Example Field",
+   "voice": "am_michael",
+   "heard": "Example field traffic November 3 to Juliet Papa right base runway 3 4 example field",
+   "errors": 1,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "You are two hundred feet high, pattern altitude is three thousand four hundred",
+   "voice": "am_michael",
+   "heard": "You are 200 feet high.  Pattern altitude is 3,400.",
+   "errors": 5,
+   "words": 13,
+   "clips": 7
+  },
+  {
+   "text": "Anybody on the ground at Example Field, Helicopter four six six three victor, can you give me a wind check",
+   "voice": "am_michael",
+   "heard": "Anybody on the ground at example field helicopter 4663 Victor can you give me a win check",
+   "errors": 1,
+   "words": 20,
+   "clips": 9
+  },
+  {
+   "text": "Front Royal traffic, November eight one seven five quebec, clear of runway two eight, Front Royal",
+   "voice": "am_michael",
+   "heard": "Front Royal, traffic, November 8, 175, Quebec, clear of runway 28, Front Royal.",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, November six five five three zero, leaving the ramp, taxiing to runway three four, Example Field",
+   "voice": "am_michael",
+   "heard": "Example field traffic November six five five three zero leaving the ramp taxiing to runway three four example field",
+   "errors": 0,
+   "words": 19,
+   "clips": 11
+  },
+  {
+   "text": "Example Field unicom, Helicopter seven niner charlie delta, nine miles south, request airport advisory",
+   "voice": "am_michael",
+   "heard": "Example field, UNICOM, helicopter seven-niner Charlie Delta, nine miles south.  Request airport advisory.",
+   "errors": 0,
+   "words": 14,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, Experimental seven five four hotel golf, right base runway three four, Example Field",
+   "voice": "am_michael",
+   "heard": "Example field traffic experimental 754 hotel golf right base runway 34 example field",
+   "errors": 0,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "Two zulu whiskey, the sock is showing about two three zero at niner, most of us are using runway two eight",
+   "voice": "am_michael",
+   "heard": "to Zulu Whiskey. The SOC is showing about 230 at Niner. Most of us are using runway 28.",
+   "errors": 2,
+   "words": 21,
+   "clips": 8
+  },
+  {
+   "text": "Example Field traffic, November three niner golf uniform, final runway three four, touch and go, Example Field",
+   "voice": "am_michael",
+   "heard": "Example field traffic November 3 9 or golf uniform final runway 3 4 touch and go example field",
+   "errors": 1,
+   "words": 17,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, November niner four one foxtrot bravo, midfield right downwind runway three four, full stop, Example Field",
+   "voice": "am_michael",
+   "heard": "example field traffic november 9 or 4-1 foxtrot bravo  midfield right downwind runway 3-4 full stop example field",
+   "errors": 1,
+   "words": 19,
+   "clips": 12
+  },
+  {
+   "text": "Front Royal traffic, Glider four three eight three foxtrot, taxiing to runway two eight, Front Royal",
+   "voice": "am_michael",
+   "heard": "Front Royal, Traffic, Glider 4383, Foxtrot, Taxying to runway 28, Front Royal",
+   "errors": 1,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "November one two three alfa bravo, Example Approach, you are three miles south of the North Range restricted area, which is active, turn right heading zero niner zero immediately",
+   "voice": "am_michael",
+   "heard": "November 1, 2, 3, Alpha Bravo, example approach, you are 3 miles south of the north range restricted  area, which is active, turn right heading 0, 9 or 0 immediately.",
+   "errors": 1,
+   "words": 29,
+   "clips": 15
+  },
+  {
+   "text": "Example Field unicom, Experimental eight zero six niner niner, nine miles east, request airport advisory",
+   "voice": "am_michael",
+   "heard": "Example field, CUNICOM, Experimental 806 Niner Niner, 9 miles east, request airport advisory.",
+   "errors": 1,
+   "words": 15,
+   "clips": 10
+  },
+  {
+   "text": "Example Field unicom, Helicopter niner niner two zero, can I get the fuel truck when I land, one hundred low lead",
+   "voice": "bf_emma",
+   "heard": "Example field, Gunicum, helicopter 909020. Can I get the fuel truck when I land? 100 low lead.",
+   "errors": 5,
+   "words": 21,
+   "clips": 8
+  },
+  {
+   "text": "Front Royal unicom, November two five seven whiskey, inbound, request fuel, top off with one hundred low lead",
+   "voice": "bf_emma",
+   "heard": "Front Royals, Gunicum, November 2 5 7 Whiskey. Inbound. Request fuel, top off with 100 low  lead.",
+   "errors": 4,
+   "words": 18,
+   "clips": 9
+  },
+  {
+   "text": "Front Royal traffic, November two eight five four yankee, clear of runway two eight, Front Royal",
+   "voice": "bf_emma",
+   "heard": "Front Royals, traffic, November 2854 Yankee.  Clear of runway 28, Front Royals.",
+   "errors": 2,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "November one five seven five juliett, Example Field unicom, wind is three one zero at four, most traffic using runway three four, altimeter three zero one four, three aircraft in the pattern",
+   "voice": "bf_emma",
+   "heard": "November 1575 Juliet. Example field.  Cunicum. Wind is 310 at 4. Most traffic using runway 34. Altimeter 3014. Three aircraft in the pattern.",
+   "errors": 1,
+   "words": 32,
+   "clips": 17
+  },
+  {
+   "text": "Front Royal traffic, Glider niner six romeo echo, short final runway two eight, Front Royal",
+   "voice": "bf_emma",
+   "heard": "Front Royals, traffic, glider 906 Romeo Echo. Short final runway 28, Front Royals.",
+   "errors": 3,
+   "words": 15,
+   "clips": 10
+  },
+  {
+   "text": "Helicopter niner two zero, roger, the self serve pump is open, or we can send the truck, park on the east ramp",
+   "voice": "bf_emma",
+   "heard": "Helicopter 9020, Roger, the self-serve pump is open, or we can send the truck, park on  the east ramp",
+   "errors": 1,
+   "words": 22,
+   "clips": 9
+  },
+  {
+   "text": "Zero whiskey juliett, loud and clear",
+   "voice": "bf_emma",
+   "heard": "Zero Whiskey Juliet.  Loud and clear.",
+   "errors": 0,
+   "words": 6,
+   "clips": 4
+  },
+  {
+   "text": "November three seven niner four quebec, Example Field unicom, wind is three one zero at four, most traffic using runway three four, altimeter three zero one four, three aircraft in the pattern",
+   "voice": "bf_emma",
+   "heard": "November 37904, Quebec.  Example field.  Gunicom, wind is 310 at 4, most traffic using runway 34, altimeter 3014, 23 aircraft in  the pattern.",
+   "errors": 3,
+   "words": 32,
+   "clips": 18
+  },
+  {
+   "text": "Front Royal traffic, November two five seven whiskey, final runway two eight, full stop, Front Royal",
+   "voice": "bf_emma",
+   "heard": "Front Royals, traffic, November 257 whiskey.  Final runway 28, full stop, Front Royals.",
+   "errors": 2,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, November four niner four one uniform, final runway three four, low approach, Example Field",
+   "voice": "bf_emma",
+   "heard": "Example field. Traffic. November 4 9 0 4 1 uniform. Final runway 3 4. Lower throat.  Example field.",
+   "errors": 3,
+   "words": 17,
+   "clips": 12
+  },
+  {
+   "text": "Eight one bravo, loud and clear",
+   "voice": "bf_emma",
+   "heard": "8-1 Bravo. Loud and clear.",
+   "errors": 0,
+   "words": 6,
+   "clips": 4
+  },
+  {
+   "text": "Three alfa bravo, transient parking is on the east ramp, tie downs are open",
+   "voice": "bf_emma",
+   "heard": "Alpha Bravo. Transient parking is on the east ramp, tie downs are open.",
+   "errors": 1,
+   "words": 14,
+   "clips": 7
+  },
+  {
+   "text": "Seven one kilo, field in sight",
+   "voice": "bf_emma",
+   "heard": "771 kilo field in sight",
+   "errors": 1,
+   "words": 6,
+   "clips": 4
+  },
+  {
+   "text": "Helicopter six three victor, wind looks like three one zero at four, runway three four",
+   "voice": "bf_emma",
+   "heard": "Helicopter 6-3 to Victor. Wind looks like 3-1-0 at 4. Runway 3-4.",
+   "errors": 1,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field traffic, November six zero two bravo victor, right base runway three four, Example Field",
+   "voice": "bf_emma",
+   "heard": "Example field traffic November 6 0 2 Bravo Victor right base runway 3 4 example field",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, November four six one three, clear of runway three four, Example Field",
+   "voice": "bf_emma",
+   "heard": "Example field traffic November 4 6 1 3 clear of runway 3 4 example field",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field traffic, Experimental niner seven three whiskey whiskey, clear of runway three four, Example Field",
+   "voice": "bf_emma",
+   "heard": "Example field traffic experimental 9073 whiskey whiskey clear of runway 3-4 example field",
+   "errors": 1,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "Pan pan, pan pan, pan pan, Potomac Approach, November four five seven one kilo, rough running engine, eight miles north of Front Royal, four thousand five hundred, looking for a place to land",
+   "voice": "bf_emma",
+   "heard": "Pan Pan Pan Pan Pan Pan Pan Pan, Potomac Approach.  November 4 571 kilo. Rough running engine, 8 miles north of front royals.  4500, looking for a place to land.",
+   "errors": 6,
+   "words": 33,
+   "clips": 16
+  },
+  {
+   "text": "November one two three alfa bravo, Example Field unicom, wind two eight zero at six, runway one six favored, two aircraft in the pattern",
+   "voice": "bf_emma",
+   "heard": "November 1, 2, 3, Alpha Bravo.  Example field, Gunicum, wind 2 8 0 at 6.  Runway 1, 6 favored, 2 aircraft in the pattern.",
+   "errors": 1,
+   "words": 24,
+   "clips": 15
+  },
+  {
+   "text": "Example Field traffic, Helicopter six five six five november, clear of runway three four, Example Field",
+   "voice": "bf_emma",
+   "heard": "Example field traffic helicopter 6565 November clear of runway 34 example field",
+   "errors": 0,
+   "words": 16,
+   "clips": 11
+  },
+  {
+   "text": "Experimental three eight three, loud and clear",
+   "voice": "bf_emma",
+   "heard": "Experimental 383, loud and clear.",
+   "errors": 0,
+   "words": 7,
+   "clips": 5
+  },
+  {
+   "text": "Example Field traffic, November eight three one yankee yankee, taxiing to runway three four, Example Field",
+   "voice": "bf_emma",
+   "heard": "Example field traffic November 8 3 1 yankee yankee taxiing to runway 3 4 example field",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Helicopter seven niner charlie delta, Example Field unicom, wind is three one zero at four, most traffic using runway three four, altimeter three zero one four, one aircraft in the pattern",
+   "voice": "bf_emma",
+   "heard": "Helicopter 790, Charlie Delta.  Example field, Cunicum, wind is 310 at 4.  Most traffic using runway 34, altimeter 3014, one aircraft in the pattern.",
+   "errors": 2,
+   "words": 31,
+   "clips": 17
+  },
+  {
+   "text": "Front Royal traffic, Experimental five two three zero sierra, departing runway two eight, departing the pattern to the north climbing to five thousand five hundred, Front Royal",
+   "voice": "bf_emma",
+   "heard": "Front Royals, traffic, experimental 5230 Sierra. Departing runway 28, departing the pattern  to the north climbing to 5500, Front Royals.",
+   "errors": 5,
+   "words": 27,
+   "clips": 14
+  },
+  {
+   "text": "Front Royal traffic, November eight two four six, clear of runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "FRONT ROYAL, traffic, November 8, 24, 6, clear of runway 28, FRONT ROYAL",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field traffic, November niner zero zero niner zero, taxiing to runway three four, Example Field",
+   "voice": "bm_fable",
+   "heard": "Example field traffic November nine zero zero nine zero taxiing to runway three four example field",
+   "errors": 0,
+   "words": 16,
+   "clips": 9
+  },
+  {
+   "text": "Front Royal traffic, November eight two three uniform x-ray, left base runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "front royal traffic november 823 uniform x-ray left base runway 28 front royal",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, November three four niner eight, final runway two eight, touch and go, Front Royal",
+   "voice": "bm_fable",
+   "heard": "Front Royal, Traffic, November 34908, Final Runway 28, Touch and Go, Front Royal",
+   "errors": 1,
+   "words": 17,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, November seven three six one, clear of runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "FRONT ROYAL, TRAFFIC, November 7, 361, CLEAR OF RUNWAY 28, FRONT ROYAL",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field unicom, Experimental niner two niner november hotel, nine miles northwest, request airport advisory",
+   "voice": "bm_fable",
+   "heard": "Example field, UNICOM, Experimental 9-0-2-9 November Hotel, 9 miles northwest, request  airport advisory",
+   "errors": 1,
+   "words": 15,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, Experimental seven four charlie x-ray, departing runway two eight, remaining in the pattern, Front Royal",
+   "voice": "bm_fable",
+   "heard": "front royal traffic experimental 7-4 charlie x-ray departing runway 2-8 remaining in the  pattern front royal",
+   "errors": 0,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, Experimental seven four charlie x-ray, midfield left downwind runway two eight, full stop, Front Royal",
+   "voice": "bm_fable",
+   "heard": "front royal traffic experimental 7-4 charlie x-ray midfield left downwind runway 2-8 full stop front royal",
+   "errors": 0,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, Experimental seven four charlie x-ray, leaving the ramp, taxiing to runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "front royal traffic experimental 7-4 charlie x-ray  leaving the ramp taxiing to runway 28 front royal",
+   "errors": 0,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, November six six five alfa tango, right downwind runway three four, touch and go, Example Field",
+   "voice": "bm_fable",
+   "heard": "Example field traffic November 6 6 5 alpha tango  Right downwind runway 3 4 touch and go example field",
+   "errors": 0,
+   "words": 19,
+   "clips": 12
+  },
+  {
+   "text": "Front Royal unicom, November seven five three hotel uniform, inbound, request fuel, top off with one hundred low lead",
+   "voice": "bm_fable",
+   "heard": "Front Royal, Unicom, November 753 hotel uniform. Inbound, request fuel, top off with 100 low lead.",
+   "errors": 2,
+   "words": 19,
+   "clips": 11
+  },
+  {
+   "text": "Example Field traffic, November eight one zero whiskey juliett, right base runway three four, Example Field",
+   "voice": "bm_fable",
+   "heard": "example field traffic november 810 whiskey juliet right base runway 34 example field",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Example Field traffic, November eight one zero whiskey juliett, final runway three four, touch and go, Example Field",
+   "voice": "bm_fable",
+   "heard": "Example field traffic November 8 1 0 whiskey Juliet final runway 3 4 touch and go example field",
+   "errors": 0,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Example Field unicom, November five six zero yankee x-ray, radio check",
+   "voice": "bm_fable",
+   "heard": "Example field, UNICOM, November 560, Yankee X-ray.  Radio check.",
+   "errors": 0,
+   "words": 11,
+   "clips": 9
+  },
+  {
+   "text": "Front Royal traffic, November five three five zero zero, clear of runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "Front Royal, traffic, November 53500, clear of runway 28, Front Royal",
+   "errors": 0,
+   "words": 16,
+   "clips": 9
+  },
+  {
+   "text": "Example Field traffic, November niner zero zero niner zero, final runway three four, touch and go, Example Field",
+   "voice": "bm_fable",
+   "heard": "Example field traffic November nine zero zero nine zero final runway three four touch and go example field",
+   "errors": 0,
+   "words": 18,
+   "clips": 10
+  },
+  {
+   "text": "Three alfa bravo, wind looks like two five zero at one one gusts one seven, runway one zero",
+   "voice": "bm_fable",
+   "heard": "Alpha Bravo. Wind looks like 250-11-GUS-17. Runway 10.",
+   "errors": 3,
+   "words": 18,
+   "clips": 9
+  },
+  {
+   "text": "Front Royal traffic, November five one four niner niner, short final runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "Front Royal, Traffic, November 514, 909, Short Final Runway 28, Front Royal",
+   "errors": 1,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, November one six eight seven, clear of runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "FRONT ROYAL, TRAFFIC, November 1687, CLEAR OF RUNWAY 28, FRONT ROYAL",
+   "errors": 0,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field traffic, November seven six seven uniform foxtrot, right downwind runway three four, full stop, Example Field",
+   "voice": "bm_fable",
+   "heard": "example field traffic november 767 uniform foxtrot  right downwind runway 34 full stop example field",
+   "errors": 0,
+   "words": 18,
+   "clips": 12
+  },
+  {
+   "text": "Front Royal traffic, November one six eight seven, final runway two eight, full stop, Front Royal",
+   "voice": "bm_fable",
+   "heard": "Front Royal, traffic, November 1687, final runway 28, full stop, Front Royal",
+   "errors": 0,
+   "words": 16,
+   "clips": 10
+  },
+  {
+   "text": "Front Royal traffic, November seven six zulu juliett, departing runway two eight, remaining in the pattern, Front Royal",
+   "voice": "bm_fable",
+   "heard": "Front Royal, traffic, November 7-6 Zulu Juliet. Departing runway 28, remaining in the pattern,  Front Royal.",
+   "errors": 0,
+   "words": 18,
+   "clips": 11
+  },
+  {
+   "text": "Front Royal traffic, November three four niner eight, left base runway two eight, Front Royal",
+   "voice": "bm_fable",
+   "heard": "Front Royal, Traffic, November 34908, Left Base Runway 28, Front Royal",
+   "errors": 1,
+   "words": 15,
+   "clips": 9
+  },
+  {
+   "text": "Example Field traffic, November eight one zero whiskey juliett, right downwind runway three four, full stop, Example Field",
+   "voice": "bm_fable",
+   "heard": "example field traffic november 810 whiskey julia  right downwind runway 34 full stop example field",
+   "errors": 1,
+   "words": 18,
+   "clips": 11
+  }
+ ]
+}

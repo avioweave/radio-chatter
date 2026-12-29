@@ -4,6 +4,31 @@ How to plug the library into two kinds of host: a browser flight sim of a real c
 position), and a ground-school course that teaches radio calls. These are **notes, not merges**: each host's owner
 applies them. Everything below uses only the public API from `src/index.js`.
 
+## Upgrading to 0.2 (phrase-level speech)
+
+0.2.0 changes how speech is assembled; the call API is the same.
+
+- **Calls carry `breaks`.** `makeCall()` / `fill()` now return `{ text, tokens, breaks }`: `breaks` are token
+  positions where the speaker pauses (the template's commas). Hosts that build their own calls without `fill()`
+  can leave it out (the whole call is then one phrase). `tokens` are still plain words, `name:<id>` place names and
+  `p-<slug>` fixed phrases, exactly as in 0.1.
+- **Manifest version 2.** `audio/manifest.json` and pack `voices/manifest.json` entries gain `words` (the tokens the
+  clip covers, e.g. `["left", "downwind", "runway"]`), `at` (`"mid"`, `"end"` or `"any"`) and a top-level
+  `decoderDelay` (`{ ogg, mp3 }` seconds to skip at the start of each decoded clip). Clip ids are no longer one word
+  each: `left_downwind_runway~m`, `2_8~e`, `traffic~e`, `p-mayday-mayday-mayday`. `ChatterAudio` still reads version 1
+  manifests (each clip then covers its own id), so an old pack `voices/` folder keeps working.
+- **Players.** `ChatterAudio.plan(call)` still returns a flat clip list; `planCall(call)` returns
+  `{ phrases: [{ clips }], missing }`, and `canVoice(call)` says whether every word has a clip. A host with its own
+  player can use the exported `buildIndex(manifest, baseUrl, format)`, `planSpeech(call, voice, [packIndex, coreIndex])`
+  and `timeline(plan)` (clip start times with a 12 ms overlap inside phrases and ~150 ms pauses at breaks).
+- **No more spelling.** `say.placeName()` never returns `l-<letter>` tokens and the core has no letter clips. A call
+  with a word no clip covers is spoken by the browser voice (`speechFallback`), so ship a pack's `voices/` folder
+  (render it with `node scripts/build-voice-list.mjs locations/<id>` + `render_voices.py --tokens ... --out ...`).
+- **Pack voice lists** (`voices/voice-names.json`) are format 2 too (one carrier sentence per name); re-render packs
+  made for 0.1 with the 0.2 renderer to get trimmed clips and the decoder-delay value (old packs still play).
+- **Ground School radio course:** `call.tokens` + `call.breaks` + `call.speaker.voice` is all a course needs to hand
+  to `ChatterAudio.play`. Courses that played single-word clips by id must switch to `planCall()` (ids changed).
+
 ## 1. A flight sim of a real place
 
 ### What the sim provides
@@ -101,7 +126,7 @@ the flight-following exchange (request, details, squawk, readback, radar contact
 A minimal, low-risk adoption in a sim like the Warren County one (three.js, no build step, modules under `web/js/`):
 
 1. Vendor the library unchanged: `web/vendor/avioweave-radio-chatter/` (src/, audio/) plus a `VERSION.md` with the
-   source tag and commit. The audio folder is about 7 MB (each clip as Opus and MP3).
+   source tag and commit. The audio folder is about 12 MB (each clip as Opus and MP3).
 2. Put the pack in the sim's private data folder (for example `<data>/radio/front-royal-kfrr/`), served by the
    sim's own server, so real-place data stays with the sim.
 3. Add one module, `web/js/radio/chatter.js`, that owns the wiring sketch above, with a single hook from the main

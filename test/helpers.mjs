@@ -13,7 +13,8 @@ export const pack = (id) => loadLocation(rawPack(id));
 export function book(id = 'example-field', seed = 1) {
   const loc = pack(id);
   const rng = createRng(seed);
-  return { loc, rng, pb: createPhrasebook(loc, { rng, vocabulary: vocabularySet() }) };
+  // Packs ship a clip for every name (test/vocabulary checks that), so calls use name tokens.
+  return { loc, rng, pb: createPhrasebook(loc, { rng, vocabulary: vocabularySet(), nameClips: new Set(loc.names.map((n) => n.id)) }) };
 }
 export const testAircraft = (over = {}) => ({ id: 'test', reg: 'N123AB', prefix: 'November', description: 'high-wing', cockpit: 'basic',
   patternKt: 80, voice: 'am_michael', souls: 2, fuelMinutes: 45, ...over });

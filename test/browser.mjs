@@ -145,6 +145,15 @@ try {
     return { seconds: b.duration, want: m.clips[key].seconds };
   });
   check('one real voice clip decodes to the manifest length', decoded.skipped || Math.abs(decoded.seconds - decoded.want) < 0.08, JSON.stringify(decoded));
+  // Calls heard so far are voiced from phrase clips: no uncovered words, fewer clips than words.
+  const planned = await page.evaluate(() => {
+    const st = window.radioChatter.state;
+    const calls = (st.sched?.log || []).map((t) => t.call).filter((c) => c && c.tokens);
+    let words = 0, clips = 0, missing = 0;
+    for (const c of calls) { const p = st.audio.planCall(c); words += c.tokens.length; clips += p.phrases.reduce((s, x) => s + x.clips.length, 0); missing += p.missing.length; }
+    return { calls: calls.length, words, clips, missing };
+  });
+  check('heard calls are voiced from phrase clips (no missing words, fewer clips than words)', planned.calls > 0 && planned.missing === 0 && planned.clips < planned.words, JSON.stringify(planned));
 
   // 1280x700
   await page.setViewportSize({ width: 1280, height: 700 });

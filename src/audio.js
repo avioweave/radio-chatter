@@ -8,20 +8,20 @@
 //   await audio.play(call);                // after a user gesture (browsers block sound before one)
 
 import { voiceFor, RADIO_ROLES } from './voices.js';
-
-const GAP_S = 0.035;    // between words
-const KEY_S = 0.18;     // mic key-up before speech
+import { buildIndex, planSpeech, timeline, TIMING } from './chunks.js';
 
 export class ChatterAudio {
-  constructor({ ctx = null, baseUrl = 'audio/', staticLevel = 0.25, volume = 0.9, speechFallback = true, fetchImpl = null } = {}) {
+  constructor({ ctx = null, baseUrl = 'audio/', staticLevel = 0.25, volume = 0.9, speechFallback = true, fetchImpl = null, timing = TIMING } = {}) {
     this.ctx = ctx;
     this.baseUrl = baseUrl;
     this.staticLevel = staticLevel;
     this.volume = volume;
     this.speechFallback = speechFallback;
     this.fetch = fetchImpl || ((u) => fetch(u));
+    this.timing = timing;
     this.manifest = null;
     this.pack = null;
+    this.index = null;
     this.buffers = new Map();
     this.format = 'ogg';
     this.muted = false;
@@ -43,7 +43,7 @@ export class ChatterAudio {
     return this.ctx;
   }
 
-  /** Read the core clip manifest. Without it, playback falls back to the browser's own speech voices. */
+  /** Read the core clip manifest (version 1 or 2). Without it, playback falls back to the browser's own speech voices. */
   async load() {
     try {
       const r = await this.fetch(this.baseUrl + 'manifest.json');
@@ -51,17 +51,29 @@ export class ChatterAudio {
     } catch { this.manifest = null; }
     const probe = globalThis.document?.createElement?.('audio');
     if (probe && probe.canPlayType && !probe.canPlayType('audio/ogg; codecs=opus')) this.format = 'mp3';
+    this.index = this.manifest ? buildIndex(this.manifest, this.baseUrl, this.format) : null;
     return Boolean(this.manifest);
   }
 
   /** Use a location pack's place-name clips (optional). names: [{ id, text }] from loadLocation(). */
   async usePack({ baseUrl = null, names = [] } = {}) {
-    this.pack = { baseUrl, names: new Map(names.map((n) => [n.id, n.text])), manifest: null };
+    this.pack = { baseUrl, names: new Map(names.map((n) => [n.id, n.text])), manifest: null, index: null };
     if (baseUrl) {
       try {
         const r = await this.fetch(baseUrl + 'manifest.json');
         if (r.ok) this.pack.manifest = await r.json();
       } catch { /* no pack clips: names are spoken word by word */ }
+    }
+    if (this.pack.manifest) {
+      const ix = this.pack.index = buildIndex(this.pack.manifest, baseUrl, this.format);
+      // A name rendered in another voice beats speaking it word by word.
+      const voices = new Set([...ix.byVoice.keys(), ...(this.index ? this.index.byVoice.keys() : [])]);
+      const all = new Map();
+      for (const m of ix.byVoice.values()) for (const [k, f] of m) if (!all.has(k)) all.set(k, f);
+      for (const v of voices) {
+        if (!ix.byVoice.has(v)) ix.byVoice.set(v, new Map());
+        for (const [k, f] of all) if (!ix.byVoice.get(v).has(k)) ix.byVoice.get(v).set(k, f);
+      }
     }
     return Boolean(this.pack.manifest);
   }
@@ -73,47 +85,38 @@ export class ChatterAudio {
     return ids;
   }
 
-  /** Resolve one token to clip entries [{ url, seconds }] for a voice, falling back as described above. */
-  resolve(token, voice) {
-    const core = this.manifest?.clips || {};
-    const entry = (clips, base, key) => {
-      const c = clips[key];
-      return c ? { url: base + c[this.format].file, seconds: c.seconds } : null;
-    };
+  /** Place names and whole-phrase tokens: keep them when a clip exists, otherwise speak their words. */
+  expandToken(token, voice) {
     if (token.startsWith('name:')) {
       const id = token.slice(5);
-      const pm = this.pack?.manifest?.clips || {};
-      const own = entry(pm, this.pack?.baseUrl || '', `${voice}/${id}`) || Object.keys(pm).filter((k) => k.endsWith('/' + id)).map((k) => entry(pm, this.pack.baseUrl, k))[0];
-      if (own) return [own];
+      if (this.pack?.index?.byVoice.get(voice)?.has(id)) return [id];
       const text = this.pack?.names.get(id) || id.replace(/-/g, ' ');
-      return text.toLowerCase().split(/\s+/).flatMap((w) => this.resolveWord(w.replace(/[^a-z0-9-]/g, ''), voice));
+      return text.toLowerCase().split(/\s+/).map((w) => w.replace(/[^a-z0-9-]/g, '')).filter(Boolean);
     }
     if (token.startsWith('p-')) {
-      const hit = entry(core, this.baseUrl, `${voice}/${token}`) || Object.keys(core).filter((k) => k.endsWith('/' + token)).map((k) => entry(core, this.baseUrl, k))[0];
-      if (hit) return [hit];
-      return token.slice(2).split('-').flatMap((w) => this.resolveWord(w, voice));
+      if (this.index?.byVoice.get(voice)?.has(token)) return [token];
+      return token.slice(2).split('-');
     }
-    return this.resolveWord(token, voice);
+    return [token];
   }
 
-  resolveWord(w, voice) {
-    if (!w) return [];
-    const core = this.manifest?.clips || {};
-    const c = core[`${voice}/${w}`] || core[Object.keys(core).find((k) => k.endsWith('/' + w) && k.split('/')[1] === w)];
-    if (c) return [{ url: this.baseUrl + c[this.format].file, seconds: c.seconds }];
-    // Unknown word: spell it.
-    return w.replace(/[^a-z]/g, '').split('').map((ch) => core[`${voice}/l-${ch}`]).filter(Boolean)
-      .map((x) => ({ url: this.baseUrl + x[this.format].file, seconds: x.seconds }));
+  /** Plan a call: { phrases: [{ clips: [{ url, seconds, offset, words }] }], missing: [token] }. */
+  planCall(call, voice = voiceFor(call)) {
+    const indexes = [this.pack?.index, this.index].filter(Boolean);
+    return planSpeech(call, voice, indexes, (t) => this.expandToken(t, voice));
   }
 
-  /** Planned clips for a call. */
-  plan(call, voice = voiceFor(call)) { return call.tokens.flatMap((t) => this.resolve(t, voice)); }
+  /** Planned clips for a call, flat (compatibility with 0.1). */
+  plan(call, voice = voiceFor(call)) { return this.planCall(call, voice).phrases.flatMap((p) => p.clips); }
+
+  /** True when every word of the call has a clip in this voice (otherwise the browser voice speaks it). */
+  canVoice(call) { return Boolean(this.index) && this.planCall(call).missing.length === 0; }
 
   /** Seconds a call will take (use as the scheduler's durationOf, times 1000). */
   duration(call) {
     if (!this.manifest) return 0.5 + call.tokens.length * 0.31;
-    const clips = this.plan(call);
-    return KEY_S + clips.reduce((s, c) => s + c.seconds + GAP_S, 0) + 0.15;
+    const radio = RADIO_ROLES.has(call.role);
+    return (radio ? this.timing.keyS : 0.05) + timeline(this.planCall(call), { seed: call.id || 1, timing: this.timing }).seconds + (radio ? this.timing.tailS : 0);
   }
 
   async buffer(url) {
@@ -123,28 +126,44 @@ export class ChatterAudio {
     return this.buffers.get(url);
   }
 
-  /** Play a call; resolves when it has finished. when: AudioContext time to start (default now). */
+  /**
+   * Play a call; resolves when it has finished. when: AudioContext time to start (default now).
+   * Clips inside a phrase are joined with a short crossfade; pauses fall only at the call's commas. A call with a
+   * word no clip covers is spoken by the browser's voice instead (never spelled letter by letter).
+   */
   async play(call, { when = null } = {}) {
     if (this.muted) return { seconds: 0 };
     const ctx = this.context();
     if (!ctx) return this.speak(call);
     if (!this.manifest) return this.speak(call);
-    const clips = this.plan(call);
-    const buffers = await Promise.all(clips.map((c) => this.buffer(c.url).catch(() => null)));
+    const plan = this.planCall(call);
+    if (plan.missing.length && this.speechFallback && globalThis.speechSynthesis) return this.speak(call);
+    const tl = timeline(plan, { seed: call.id || 1, timing: this.timing });
+    const buffers = await Promise.all(tl.items.map((c) => this.buffer(c.url).catch(() => null)));
     const radio = RADIO_ROLES.has(call.role);
     const t0 = Math.max(ctx.currentTime + 0.02, when ?? 0);
     const chain = this.voiceChain(radio);
-    let t = t0 + (radio ? KEY_S : 0.05);
-    for (const b of buffers) {
-      if (!b) continue;
+    const start = t0 + (radio ? this.timing.keyS : 0.05);
+    tl.items.forEach((it, i) => {
+      const b = buffers[i];
+      if (!b) return;
       const src = ctx.createBufferSource();
       src.buffer = b;
-      src.connect(chain.input);
-      src.start(t);
-      t += b.duration + GAP_S;
-    }
-    if (radio) this.hiss(t0, t + 0.05);
-    const seconds = t - t0 + (radio ? 0.15 : 0);
+      const g = ctx.createGain();
+      const at = start + it.at;
+      const len = Math.max(0.01, Math.min(it.seconds, (b.duration || it.seconds) - it.offset));
+      if (g.gain.setValueAtTime) {
+        g.gain.setValueAtTime(0, at);
+        g.gain.linearRampToValueAtTime(1, at + it.fadeIn);
+        g.gain.setValueAtTime(1, at + Math.max(it.fadeIn, len - it.fadeOut));
+        g.gain.linearRampToValueAtTime(0, at + len);
+      }
+      src.connect(g); g.connect(chain.input);
+      src.start(at, it.offset, len);
+    });
+    const end = start + tl.seconds;
+    if (radio) this.hiss(t0, end + 0.05);
+    const seconds = end - t0 + (radio ? this.timing.tailS : 0);
     await new Promise((res) => setTimeout(res, Math.max(0, (t0 - ctx.currentTime + seconds) * 1000)));
     return { seconds };
   }

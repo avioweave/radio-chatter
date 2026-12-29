@@ -4,7 +4,7 @@
 // airspace warnings, a target-drop event coordinator, cockpit callouts and an instructor who coaches.
 // Every place-specific fact lives in a location pack (locations/<id>/location.json); the core has none.
 // No dependencies, no build step.
-export const VERSION = '0.1.1';
+export const VERSION = '0.2.0';
 
 export * as say from './speak.js';
 export { createRng, wrapRng } from './rng.js';
@@ -24,4 +24,5 @@ export { makeAircraft, randomRegistration, isValidRegistration } from './traffic
 export { VOICES, ROLE_VOICES, voiceFor, RADIO_ROLES } from './voices.js';
 export { coreVocabulary, vocabularySet, SLOT_WORDS, SAY_AS } from './vocabulary.js';
 export { ChatterAudio } from './audio.js';
+export { buildIndex, planSpeech, planPhrase, phrasesOfTokens, timeline, TIMING } from './chunks.js';
 export * as geo from './geo.js';

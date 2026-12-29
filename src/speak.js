@@ -3,7 +3,7 @@
 // Every helper returns a "spoken" value: { text, tokens }.
 //   text   - what the transcript shows ("two eight")
 //   tokens - the clip ids the voice player strings together (["2", "8"])
-// Clip ids are lowercase words; digits are "0".."9"; spelled letters are "l-a".."l-z".
+// Clip ids are lowercase words; digits are "0".."9".
 
 export const PHONETIC = {
   A: 'alfa', B: 'bravo', C: 'charlie', D: 'delta', E: 'echo', F: 'foxtrot', G: 'golf', H: 'hotel', I: 'india',
@@ -175,22 +175,16 @@ export function compass(deg) {
 }
 
 /**
- * A place name. Uses the name's own clip when the location pack supplies one (token "name:<id>"),
- * otherwise each word is spoken from the core vocabulary, and words the vocabulary lacks are spelled
- * letter by letter ("l-f", "l-r", ...). The voice player resolves which of these it actually has.
+ * A place name. Uses the name's own clip when the location pack supplies one (token "name:<id>"), otherwise the
+ * words of the name as plain tokens. Unknown words are never spelled letter by letter any more: when the voices
+ * have no clip for a word, the player speaks that whole call with the browser's own voice instead.
+ * (`vocabulary` is accepted for compatibility and no longer changes the result.)
  */
-export function placeName(name, { vocabulary = null, nameClips = null } = {}) {
+export function placeName(name, { vocabulary = null, nameClips = null } = {}) { // eslint-disable-line no-unused-vars
   const text = String(name).trim();
   const id = nameId(text);
   if (nameClips && nameClips.has(id)) return { text, tokens: [`name:${id}`] };
-  const tokens = [];
-  for (const w of text.split(/\s+/)) {
-    const t = tokenOfWord(w);
-    if (!t) continue;
-    if (!vocabulary || vocabulary.has(t)) tokens.push(t);
-    else for (const ch of t.replace(/[^a-z]/g, '')) tokens.push(`l-${ch}`);
-  }
-  return { text, tokens };
+  return { text, tokens: text.split(/\s+/).map(tokenOfWord).filter(Boolean) };
 }
 
 /** Stable clip id for a place name: "Example Field" -> "example-field". */

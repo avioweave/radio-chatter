@@ -25,7 +25,7 @@ export function channelFor(role, loc, eventMhz) {
 /**
  * A phrasebook bound to one location.
  *   opts.rng        - seeded rng (variety)
- *   opts.vocabulary - Set of word clip ids the voices have (names not in it get spelled out)
+ *   opts.vocabulary - accepted for compatibility (names are no longer spelled out letter by letter)
  *   opts.nameClips  - Set of place-name clip ids the pack's voices/ folder supplies
  */
 export function createPhrasebook(loc, { rng = createRng(1), vocabulary = null, nameClips = null } = {}) {

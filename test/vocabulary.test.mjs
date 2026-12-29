@@ -1,10 +1,10 @@
-// Every token any call can produce must be playable: a core word or phrase clip, a pack name clip, or spelled
-// letters. The generated clip list must match the code, and when clips are rendered the manifest must cover it.
+// Every token any call can produce must be playable: a core clip or a pack name clip (never spelled letters). The generated clip list must match the code, and when clips are rendered the manifest must cover it.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { coreVocabulary, vocabularySet } from '../src/vocabulary.js';
+import { coreList } from '../scripts/build-voice-list.mjs';
 import { EmergencyFlow } from '../src/emergency.js';
 import { awosBroadcast, randomWeather } from '../src/weather.js';
 import { eventCalls } from '../src/event.js';
@@ -34,19 +34,19 @@ for (const id of PACKS) {
 
 test('scripts/voice-tokens.json matches the code (run: node scripts/build-voice-list.mjs)', () => {
   const file = JSON.parse(readFileSync(join(ROOT, 'scripts', 'voice-tokens.json'), 'utf8'));
-  const v = coreVocabulary();
-  const want = new Map([...v.words, ...v.phrases].map(([id, x]) => [id, [...x.voices].sort().join(',')]));
-  const have = new Map(file.tokens.map((t) => [t.id, t.voices.join(',')]));
-  assert.deepEqual([...have].sort(), [...want].sort());
+  assert.equal(file.version, 2);
+  assert.deepEqual(file, JSON.parse(JSON.stringify(coreList())));
 });
 
 test('rendered manifest covers every core clip', { skip: !existsSync(join(ROOT, 'audio', 'manifest.json')) }, () => {
   const m = JSON.parse(readFileSync(join(ROOT, 'audio', 'manifest.json'), 'utf8'));
   const file = JSON.parse(readFileSync(join(ROOT, 'scripts', 'voice-tokens.json'), 'utf8'));
   const missing = [];
-  for (const t of file.tokens) for (const voice of t.voices) if (!m.clips[`${voice}/${t.id}`]) missing.push(`${voice}/${t.id}`);
+  for (const c of file.carriers) for (const k of c.cuts) for (const voice of k.voices) if (!m.clips[`${voice}/${k.id}`]) missing.push(`${voice}/${k.id}`);
   assert.deepEqual(missing, []);
   assert.equal(m.engine.name, 'Kokoro-82M');
+  assert.equal(m.version, 2);
+  assert.ok(!Object.keys(m.clips).some((k) => /\/l-[a-z]$/.test(k)), 'no spelled-letter clips');
 });
 
 for (const id of PACKS) {
