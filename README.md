@@ -8,7 +8,7 @@ radio, the automated weather recording, planes talking to each other, a controll
 emergencies, warnings when someone heads into restricted airspace, a fly-in contest calling hits and misses, the
 airplane's own warning voices, and a flight instructor in the right seat who tells you when you are five knots fast.
 
-Live demo: https://lewismoten.github.io/avioweave-radio-chatter/
+Live demo: https://avioweave.github.io/radio-chatter/
 
 ![The demo at 1440x760: the airport scene on the left, the radio, buttons and transcript on the right](docs/screenshots/1440-ambient.png)
 

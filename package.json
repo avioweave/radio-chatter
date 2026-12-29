@@ -1,5 +1,5 @@
 {
-  "name": "@lewismoten/avioweave-radio-chatter",
+  "name": "@avioweave/radio-chatter",
   "version": "0.1.1",
   "description": "AvioWeave Radio Chatter. Believable radio traffic for a non-towered airport in a browser flight sim: self-announce calls, unicom, automated weather, emergencies, airspace warnings, event calls, cockpit callouts and an instructor, voiced with local speech clips. Part of the AvioWeave family.",
   "type": "module",
@@ -35,10 +35,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lewismoten/avioweave-radio-chatter.git"
+    "url": "git+https://github.com/avioweave/radio-chatter.git"
   },
-  "homepage": "https://lewismoten.github.io/avioweave-radio-chatter/",
+  "homepage": "https://avioweave.github.io/radio-chatter/",
   "bugs": {
-    "url": "https://github.com/lewismoten/avioweave-radio-chatter/issues"
+    "url": "https://github.com/avioweave/radio-chatter/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
