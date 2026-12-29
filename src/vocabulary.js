@@ -1,6 +1,6 @@
-// The core clip list: every word and fixed phrase the core can say, and which voices need each one.
-// Place names are NOT here: they come from a location pack (its voices/ folder) or are spoken word by word,
-// with unknown words spelled letter by letter.
+// The core word list: every word and fixed phrase the core can say, and which voices need each one, plus how the
+// speech model should read a token (SAY_AS). The clips themselves are cut from whole sentences: see inventory.js.
+// Place names are NOT here: they come from a location pack (its voices/ folder). Nothing is spelled letter by letter.
 
 import { TEMPLATES, variants } from './templates.js';
 import { phrasesOf, literalWordsOf } from './template.js';
@@ -34,8 +34,6 @@ export const ROLE_ONLY_WORDS = {
   event: ['hit', 'bullseye', 'ring', 'inner', 'outer'],
 };
 
-export const LETTER_TOKENS = 'abcdefghijklmnopqrstuvwxyz'.split('').map((c) => `l-${c}`);
-
 /** Spoken text for a word token when it differs from the token (what the speech model reads). */
 export const SAY_AS = {
   niner: '[Niner](/nˈInəɹ/)',
@@ -49,7 +47,7 @@ export const SAY_AS = {
   'low-wing': 'low wing',
   'light-sport': 'light sport',
   a: 'a',
-  ...Object.fromEntries('abcdefghijklmnopqrstuvwxyz'.split('').map((c) => [`l-${c}`, c.toUpperCase() + '.'])),
+  i: 'I',
 };
 
 const ALL_VOICES = VOICES.map((v) => v.id);
@@ -73,7 +71,6 @@ export function coreVocabulary() {
   DIGIT_WORDS.forEach((_, d) => addWord(String(d)));
   for (const w of COUNT_WORDS) addWord(w);
   for (const w of SLOT_WORDS) addWord(w, roleOnly.has(w) ? voicesForRole(roleOnly.get(w)) : ALL_VOICES);
-  for (const t of LETTER_TOKENS) addWord(t);
   for (const [kind, entry] of Object.entries(TEMPLATES)) {
     for (const tmpl of variants(kind)) {
       // Literal template words: only the voices of the role that says the template.
@@ -91,7 +88,7 @@ export function coreVocabulary() {
   return { words, phrases };
 }
 
-/** Set of every clip id in the core (for placeName spelling decisions and coverage tests). */
+/** Set of every word and phrase id the core can say (coverage tests; createPhrasebook still accepts it). */
 export function vocabularySet() {
   const v = coreVocabulary();
   return new Set([...v.words.keys(), ...v.phrases.keys()]);

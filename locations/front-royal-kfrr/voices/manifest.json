@@ -1,6 +1,6 @@
 {
  "format": "avioweave-radio-chatter-clips",
- "version": 1,
+ "version": 2,
  "engine": {
   "name": "Kokoro-82M",
   "license": "Apache-2.0",
@@ -8,10 +8,14 @@
   "source": "https://huggingface.co/hexgrad/Kokoro-82M"
  },
  "sampleRate": 24000,
- "speed": 1.1,
+ "speed": 1.15,
  "encoding": {
-  "ogg": "Opus 24 kbit/s mono",
-  "mp3": "MP3 32 kbit/s mono 24 kHz"
+  "ogg": "Opus 20 kbit/s mono",
+  "mp3": "MP3 24 kbit/s mono 24 kHz"
+ },
+ "decoderDelay": {
+  "ogg": 0.0,
+  "mp3": 0.046
  },
  "voices": [
   {
@@ -31,683 +35,891 @@
    "lang": "b"
   }
  ],
- "totalBytes": 526512,
+ "totalBytes": 429216,
  "clips": {
   "af_heart/front-royal": {
    "ogg": {
     "file": "af_heart/front-royal.ogg",
-    "bytes": 2358,
-    "sha256": "bc9138ff06381e88af6a74bc5d32f9ddf27b3e8bb985ce48d6ce9675228c08b3"
+    "bytes": 2186,
+    "sha256": "f6fd99735b6287e8232f399d8642548c397709fe080b88623a6deccf974ab576"
    },
    "mp3": {
     "file": "af_heart/front-royal.mp3",
-    "bytes": 3072,
-    "sha256": "7f5ca36ebba552501ac0caa4cfcbc320f42c2c6e98686e7aa5cce30afe311569"
+    "bytes": 2664,
+    "sha256": "26e8bc04f9792c898490d85d876236436545b52bd025748059d6a96bc08373bc"
    },
-   "seconds": 0.768
-  },
-  "af_heart/potomac-approach": {
-   "ogg": {
-    "file": "af_heart/potomac-approach.ogg",
-    "bytes": 3195,
-    "sha256": "1dbef621834262ad622fe5e867bb9e218747f88da2f5c555811473290e2ad531"
-   },
-   "mp3": {
-    "file": "af_heart/potomac-approach.mp3",
-    "bytes": 4128,
-    "sha256": "3e07c84cd1f07f58ffed5acc34b8ac3a8dbb4d4f80d272c1c4f47547acc1bddd"
-   },
-   "seconds": 1.032
-  },
-  "af_heart/winchester": {
-   "ogg": {
-    "file": "af_heart/winchester.ogg",
-    "bytes": 2473,
-    "sha256": "c00dbaad38eb93589ba86f24ea2ea6d39e6bbb832a0b563441ad80f1e59ac6e5"
-   },
-   "mp3": {
-    "file": "af_heart/winchester.mp3",
-    "bytes": 3264,
-    "sha256": "9c34efddb2be201987cd3116ea1bcceb1a61a6cec635eba0401a9b5b105f87d6"
-   },
-   "seconds": 0.816
-  },
-  "af_heart/luray": {
-   "ogg": {
-    "file": "af_heart/luray.ogg",
-    "bytes": 1851,
-    "sha256": "088d80ad44bc69c9f4331c03ae3dd55cbde3aea427d276737182acf7a5bb971f"
-   },
-   "mp3": {
-    "file": "af_heart/luray.mp3",
-    "bytes": 2400,
-    "sha256": "749c4d3580d1ab3ae2a47cf65dbdebd5ff9039089344e48fdfe0d2187b372033"
-   },
-   "seconds": 0.6
-  },
-  "af_heart/shenandoah-national-park": {
-   "ogg": {
-    "file": "af_heart/shenandoah-national-park.ogg",
-    "bytes": 4607,
-    "sha256": "089a1f02c5962efc4a1218c41997ee0cf8626ed4b831369ac961681718ea8cf5"
-   },
-   "mp3": {
-    "file": "af_heart/shenandoah-national-park.mp3",
-    "bytes": 6048,
-    "sha256": "851c70c292c27feab247a93bbb6ae8cb6a0abe0d209248a3940a3adacbbe0e7d"
-   },
-   "seconds": 1.512
-  },
-  "af_heart/the-dulles-mode-c-veil": {
-   "ogg": {
-    "file": "af_heart/the-dulles-mode-c-veil.ogg",
-    "bytes": 4064,
-    "sha256": "f65ba13c25415c020508a6aeb8c34c3bafafc8d4d5b02500196f9994230dc39c"
-   },
-   "mp3": {
-    "file": "af_heart/the-dulles-mode-c-veil.mp3",
-    "bytes": 5280,
-    "sha256": "fb04e51c8407789e3820e27f1d8f1a25fe5612b722d462e0f53e7d742287d703"
-   },
-   "seconds": 1.32
-  },
-  "af_heart/the-washington-class-bravo": {
-   "ogg": {
-    "file": "af_heart/the-washington-class-bravo.ogg",
-    "bytes": 4663,
-    "sha256": "ac47db21734c3b887ceaf97135a25f780eefdafcaf69fa08cb893fcb57f5a4a2"
-   },
-   "mp3": {
-    "file": "af_heart/the-washington-class-bravo.mp3",
-    "bytes": 6048,
-    "sha256": "0d64a7cc63f6222752a8be914059402b630468ec8a8f5a887ae63de4d558267b"
-   },
-   "seconds": 1.512
-  },
-  "af_heart/the-washington-special-flight-rules-area": {
-   "ogg": {
-    "file": "af_heart/the-washington-special-flight-rules-area.ogg",
-    "bytes": 6424,
-    "sha256": "286f2eec1f3fb3b590686f2096c32c468234ce77e9d08cc7efbab3e187c5cfab"
-   },
-   "mp3": {
-    "file": "af_heart/the-washington-special-flight-rules-area.mp3",
-    "bytes": 8256,
-    "sha256": "94d5b68364f3eb2348fea7ff94742deb7bf8553b93a628e396da091b783aa3d2"
-   },
-   "seconds": 2.064
-  },
-  "af_heart/restricted-area-six-six-zero-eight-alfa": {
-   "ogg": {
-    "file": "af_heart/restricted-area-six-six-zero-eight-alfa.ogg",
-    "bytes": 6965,
-    "sha256": "4c51afde1ec4095eca2749a4671bfd861bce351d5811c5fa51c57888b080004d"
-   },
-   "mp3": {
-    "file": "af_heart/restricted-area-six-six-zero-eight-alfa.mp3",
-    "bytes": 8928,
-    "sha256": "35624cea78c2652255661e777a426e68ea52becef80bef3785506c1161233a5c"
-   },
-   "seconds": 2.232
-  },
-  "af_heart/front-royal-town": {
-   "ogg": {
-    "file": "af_heart/front-royal-town.ogg",
-    "bytes": 3324,
-    "sha256": "5cdb169776a0b66e1e6f6761e4eb92583e13306ff3674764bd72eda745e5b76e"
-   },
-   "mp3": {
-    "file": "af_heart/front-royal-town.mp3",
-    "bytes": 4224,
-    "sha256": "562f6cac090163a309fc3fdc793afc8ef670e1e72451498bbae9ec644642209e"
-   },
-   "seconds": 1.056
-  },
-  "af_heart/the-linden-vor": {
-   "ogg": {
-    "file": "af_heart/the-linden-vor.ogg",
-    "bytes": 3404,
-    "sha256": "0ea731af1d2747f8e6a596a6cdf8a1175e9aedbe89fb4d1bac86da49ac820585"
-   },
-   "mp3": {
-    "file": "af_heart/the-linden-vor.mp3",
-    "bytes": 4320,
-    "sha256": "f89ff103074c566d599563fb83d0aa3c7dd8ebe3291d49367de01648740d41a9"
-   },
-   "seconds": 1.08
-  },
-  "af_heart/pumpkin-drop": {
-   "ogg": {
-    "file": "af_heart/pumpkin-drop.ogg",
-    "bytes": 2798,
-    "sha256": "beb94eea55af271be544e1029610a1b39bc5e90fe340bee366b06139460dfbcc"
-   },
-   "mp3": {
-    "file": "af_heart/pumpkin-drop.mp3",
-    "bytes": 3744,
-    "sha256": "f4b7672f2522fb63a3f0de44bbcb477db4b6f4f46290fe395b6e4188171a266e"
-   },
-   "seconds": 0.936
-  },
-  "af_heart/drop-boss": {
-   "ogg": {
-    "file": "af_heart/drop-boss.ogg",
-    "bytes": 2549,
-    "sha256": "a78ad20769637da88e750f21a94ce92947433b47e9da0c99c05acca373389557"
-   },
-   "mp3": {
-    "file": "af_heart/drop-boss.mp3",
-    "bytes": 3360,
-    "sha256": "0c734a6576f395ca9615572368e4486e08903c18a1fa3a528593f32d58bc7f0b"
-   },
-   "seconds": 0.84
+   "seconds": 0.826,
+   "words": [
+    "front-royal"
+   ],
+   "at": "any"
   },
   "am_michael/front-royal": {
    "ogg": {
     "file": "am_michael/front-royal.ogg",
-    "bytes": 2892,
-    "sha256": "7c78dc90bf2324710265f896b42891610b875786caa36a5f71bd06f9b8ca0dc7"
+    "bytes": 2578,
+    "sha256": "1f5acef87337a7d64a4b51074570476c6b7507b307f61dcf47f411eb1f15247d"
    },
    "mp3": {
     "file": "am_michael/front-royal.mp3",
-    "bytes": 3648,
-    "sha256": "b8f0a7d7a5e50268505862cf1aad6367d8a075d55c0702d465dff5db54b82513"
+    "bytes": 3168,
+    "sha256": "e19130db2b497420acf1f48cd20b0325113f05599996f7958c95d6f9c4cadac3"
    },
-   "seconds": 0.912
-  },
-  "am_michael/potomac-approach": {
-   "ogg": {
-    "file": "am_michael/potomac-approach.ogg",
-    "bytes": 3652,
-    "sha256": "883244f19884da9b693838cce90925c20e1e1eeff4ceb647fc38b2e24c6196d1"
-   },
-   "mp3": {
-    "file": "am_michael/potomac-approach.mp3",
-    "bytes": 4704,
-    "sha256": "2b0a2b818cc6c731ea68de70b41d871154eea1ebf293e5722a6dc8a31ca1202d"
-   },
-   "seconds": 1.176
-  },
-  "am_michael/winchester": {
-   "ogg": {
-    "file": "am_michael/winchester.ogg",
-    "bytes": 2932,
-    "sha256": "94280fd05f3d3654cbfd4666e3f7f895446d9c2292eb30199471879b2e6c01e3"
-   },
-   "mp3": {
-    "file": "am_michael/winchester.mp3",
-    "bytes": 3744,
-    "sha256": "98cea1432758da1684abbdb9dd99635c5a55ba895c1fc6dd49ac45bc1a0e16dd"
-   },
-   "seconds": 0.936
-  },
-  "am_michael/luray": {
-   "ogg": {
-    "file": "am_michael/luray.ogg",
-    "bytes": 2148,
-    "sha256": "2de28de6cd079997aa177d42907f04f07c62ef7bcd80c3f988f6e3e621cf3043"
-   },
-   "mp3": {
-    "file": "am_michael/luray.mp3",
-    "bytes": 2688,
-    "sha256": "08f5ee80e7852934ce59781b18e82d655b1f37924dc8dabb7296f772ab610e94"
-   },
-   "seconds": 0.672
-  },
-  "am_michael/shenandoah-national-park": {
-   "ogg": {
-    "file": "am_michael/shenandoah-national-park.ogg",
-    "bytes": 5145,
-    "sha256": "faf20a5f96f9ab8a10606aabbd2ba7af02d221d0d47215d1a16de6f8d40ae424"
-   },
-   "mp3": {
-    "file": "am_michael/shenandoah-national-park.mp3",
-    "bytes": 6624,
-    "sha256": "3222455b6e3df5663fac4c7a2ef3803bf2a533382df08c6dbd6eef37a963699f"
-   },
-   "seconds": 1.656
-  },
-  "am_michael/the-dulles-mode-c-veil": {
-   "ogg": {
-    "file": "am_michael/the-dulles-mode-c-veil.ogg",
-    "bytes": 5026,
-    "sha256": "31d5999c9f879fa5ae87d2ff463e6962a7b0f48188bf1fb1d5a87be2302e0d46"
-   },
-   "mp3": {
-    "file": "am_michael/the-dulles-mode-c-veil.mp3",
-    "bytes": 5856,
-    "sha256": "1b867df03e6813adf2a1b422c99e7edbdb6f8c8fb482b0a1f66bce093c010285"
-   },
-   "seconds": 1.464
-  },
-  "am_michael/the-washington-class-bravo": {
-   "ogg": {
-    "file": "am_michael/the-washington-class-bravo.ogg",
-    "bytes": 5266,
-    "sha256": "41f1367b0f6312c2aedf57652e6d45c70a5a94315cfae3c6df41d2776a0467d5"
-   },
-   "mp3": {
-    "file": "am_michael/the-washington-class-bravo.mp3",
-    "bytes": 6720,
-    "sha256": "2caefe619ba319503bad755d60ad9029f1a6fdfd93f6f1afef124b49301e2911"
-   },
-   "seconds": 1.68
-  },
-  "am_michael/the-washington-special-flight-rules-area": {
-   "ogg": {
-    "file": "am_michael/the-washington-special-flight-rules-area.ogg",
-    "bytes": 7030,
-    "sha256": "8eedcda5840ef2598fdce52bd49ba1071bcb698a70b198aab9bfc0ee102d0581"
-   },
-   "mp3": {
-    "file": "am_michael/the-washington-special-flight-rules-area.mp3",
-    "bytes": 8928,
-    "sha256": "6ef1086e39efb2e9d7d30e668aeab376293f14d4a5a0bf37799abedb58868752"
-   },
-   "seconds": 2.232
-  },
-  "am_michael/restricted-area-six-six-zero-eight-alfa": {
-   "ogg": {
-    "file": "am_michael/restricted-area-six-six-zero-eight-alfa.ogg",
-    "bytes": 7540,
-    "sha256": "43fb1e865eeaf328e1739ec9854637de1aed573606f50a86343a0395870abe61"
-   },
-   "mp3": {
-    "file": "am_michael/restricted-area-six-six-zero-eight-alfa.mp3",
-    "bytes": 9600,
-    "sha256": "b542e0690c3d0447cc0ad9571094a96bc87e57d691015c93a5e4397ac8758e0b"
-   },
-   "seconds": 2.4
-  },
-  "am_michael/front-royal-town": {
-   "ogg": {
-    "file": "am_michael/front-royal-town.ogg",
-    "bytes": 3812,
-    "sha256": "5a27020d7fd90a39f49fefcb2cdf42e275f88400341c0dde060e514e986d6552"
-   },
-   "mp3": {
-    "file": "am_michael/front-royal-town.mp3",
-    "bytes": 4896,
-    "sha256": "b282e70fe81ca3c059faba4582b90a86316c1e4e448cffd0d892d58dd25e4fa3"
-   },
-   "seconds": 1.224
-  },
-  "am_michael/the-linden-vor": {
-   "ogg": {
-    "file": "am_michael/the-linden-vor.ogg",
-    "bytes": 3819,
-    "sha256": "3b8b2e1ab3159c1f649d0c8447f065a8aa7b9a45b9115770a5bf350d65776eb1"
-   },
-   "mp3": {
-    "file": "am_michael/the-linden-vor.mp3",
-    "bytes": 4800,
-    "sha256": "790709aa940df36531ecdde7cfc26392f47e1e936c66bdcc6ba3bf71eb09a741"
-   },
-   "seconds": 1.2
-  },
-  "am_michael/pumpkin-drop": {
-   "ogg": {
-    "file": "am_michael/pumpkin-drop.ogg",
-    "bytes": 3016,
-    "sha256": "5a776cc110479eed42a6a3090a3ab0f57923af2baa424754da8a0b3c1dd2b5a1"
-   },
-   "mp3": {
-    "file": "am_michael/pumpkin-drop.mp3",
-    "bytes": 3936,
-    "sha256": "56c36cf3000eb252f09a710c61cc0e58dc37a577912b72d1beec75651700fe39"
-   },
-   "seconds": 0.984
-  },
-  "am_michael/drop-boss": {
-   "ogg": {
-    "file": "am_michael/drop-boss.ogg",
-    "bytes": 2797,
-    "sha256": "3fd9ee3b64fb14bc6c0a37440f03c036819c744b94ea168d1dc8c4d2012816f5"
-   },
-   "mp3": {
-    "file": "am_michael/drop-boss.mp3",
-    "bytes": 3552,
-    "sha256": "ee0da5a3ed8cc20c7940e1e6dd3d49ced1ac05951b5b2f7984d9d4cf40d722ba"
-   },
-   "seconds": 0.888
+   "seconds": 0.998,
+   "words": [
+    "front-royal"
+   ],
+   "at": "any"
   },
   "bf_emma/front-royal": {
    "ogg": {
     "file": "bf_emma/front-royal.ogg",
-    "bytes": 3039,
-    "sha256": "23084cd2c2b073a9c48a5c5f0f669f780aa2268e38785ed04414fc9d8f951399"
+    "bytes": 2769,
+    "sha256": "1e6b930076bf0e3fe0e4143381a45f5a5f9c63f8f96870e0a7d5f78c4864ebf7"
    },
    "mp3": {
     "file": "bf_emma/front-royal.mp3",
-    "bytes": 4032,
-    "sha256": "66f2ad292c5b3ca8f9c733befd418f1b71f20d9d11883ebb6a6d3f235d09196d"
+    "bytes": 3456,
+    "sha256": "56b339be926bcaa6b64e5c13bcdbbfed9097903b3cffa5a4424cc2a04e7008f4"
    },
-   "seconds": 1.008
-  },
-  "bf_emma/potomac-approach": {
-   "ogg": {
-    "file": "bf_emma/potomac-approach.ogg",
-    "bytes": 3539,
-    "sha256": "a765327704819aff80600b719f4e94146357945bfb9de6d3cf06905de57e21b8"
-   },
-   "mp3": {
-    "file": "bf_emma/potomac-approach.mp3",
-    "bytes": 4608,
-    "sha256": "044b521a277f4cbb351cf7468c5288b45ba0f671c4de7deccc8d2268ca9904e1"
-   },
-   "seconds": 1.152
-  },
-  "bf_emma/winchester": {
-   "ogg": {
-    "file": "bf_emma/winchester.ogg",
-    "bytes": 2831,
-    "sha256": "dee4d94a0a94be5ad8b848daea32670f39ea665a287005b322254c91bf9abc88"
-   },
-   "mp3": {
-    "file": "bf_emma/winchester.mp3",
-    "bytes": 3648,
-    "sha256": "54f33f653c3403ca285bd3bd6f920b446fb97c8414afac6ae769df8ec7ae2eb2"
-   },
-   "seconds": 0.912
-  },
-  "bf_emma/luray": {
-   "ogg": {
-    "file": "bf_emma/luray.ogg",
-    "bytes": 2878,
-    "sha256": "e80a3e3708a93b07e8aa82dbf3dcafa1684c9a255f6ce4ff8e499e96ce024dd9"
-   },
-   "mp3": {
-    "file": "bf_emma/luray.mp3",
-    "bytes": 4128,
-    "sha256": "b860350851341998e9cf634fbbe22d77565c2d0b340a59193c0c78de1ec2ccd1"
-   },
-   "seconds": 1.032
-  },
-  "bf_emma/shenandoah-national-park": {
-   "ogg": {
-    "file": "bf_emma/shenandoah-national-park.ogg",
-    "bytes": 4999,
-    "sha256": "b64db543d85f97369a5ecafd8a00df5dacac43e620f72d9cb8c55d772246f1da"
-   },
-   "mp3": {
-    "file": "bf_emma/shenandoah-national-park.mp3",
-    "bytes": 6624,
-    "sha256": "c432acda677f9facc864d6ffa62d425a4104f342a3e89bcc8e7126e7b1a06ece"
-   },
-   "seconds": 1.656
-  },
-  "bf_emma/the-dulles-mode-c-veil": {
-   "ogg": {
-    "file": "bf_emma/the-dulles-mode-c-veil.ogg",
-    "bytes": 4809,
-    "sha256": "f205525318ab02bb93b1bdb6e406250e4e7025b6094e0d102459b9c09d207352"
-   },
-   "mp3": {
-    "file": "bf_emma/the-dulles-mode-c-veil.mp3",
-    "bytes": 6240,
-    "sha256": "f4d50092211d645e3316835908a6b3317414706c6a6513df411e23d072161b08"
-   },
-   "seconds": 1.56
-  },
-  "bf_emma/the-washington-class-bravo": {
-   "ogg": {
-    "file": "bf_emma/the-washington-class-bravo.ogg",
-    "bytes": 5204,
-    "sha256": "909f5ff30dad0ec8336859d507e028c3071ad1fe191d55ad72bc1580f9df27da"
-   },
-   "mp3": {
-    "file": "bf_emma/the-washington-class-bravo.mp3",
-    "bytes": 6720,
-    "sha256": "702290749caa366ad28cf5627efaa6570ccc36af92a667d947939a171fa5e78e"
-   },
-   "seconds": 1.68
-  },
-  "bf_emma/the-washington-special-flight-rules-area": {
-   "ogg": {
-    "file": "bf_emma/the-washington-special-flight-rules-area.ogg",
-    "bytes": 6924,
-    "sha256": "d0d331e975973caee7fdc452dc2c90cfff0760de1a193f80bef40f7d3ed55836"
-   },
-   "mp3": {
-    "file": "bf_emma/the-washington-special-flight-rules-area.mp3",
-    "bytes": 8928,
-    "sha256": "6617bb9dc5b253329ae601d4efbe963a99edf242eb228af35415f1c0a0b3ab98"
-   },
-   "seconds": 2.232
-  },
-  "bf_emma/restricted-area-six-six-zero-eight-alfa": {
-   "ogg": {
-    "file": "bf_emma/restricted-area-six-six-zero-eight-alfa.ogg",
-    "bytes": 8242,
-    "sha256": "862b02890de4621c63d208c3025852faf4c4d7fd1f11a3228061cc15367c677f"
-   },
-   "mp3": {
-    "file": "bf_emma/restricted-area-six-six-zero-eight-alfa.mp3",
-    "bytes": 10656,
-    "sha256": "0cfcd2863c6ea8acc38f5976df854f3fbfc9b8c50674192567b68aa6380dbdd7"
-   },
-   "seconds": 2.664
-  },
-  "bf_emma/front-royal-town": {
-   "ogg": {
-    "file": "bf_emma/front-royal-town.ogg",
-    "bytes": 3897,
-    "sha256": "c66434970fa116af15631a306e7f80691285e32bc36aaffb628d358bcc0ef984"
-   },
-   "mp3": {
-    "file": "bf_emma/front-royal-town.mp3",
-    "bytes": 4992,
-    "sha256": "b8525a91e802dd9bbc0451c9f81371626b5d9c52e00d4d0a7db1d4af1f71fd90"
-   },
-   "seconds": 1.248
-  },
-  "bf_emma/the-linden-vor": {
-   "ogg": {
-    "file": "bf_emma/the-linden-vor.ogg",
-    "bytes": 4009,
-    "sha256": "ccafde9c53fe5f5483fcf38e49d3dd055ae71acc4ce6d5ab0830015696493b27"
-   },
-   "mp3": {
-    "file": "bf_emma/the-linden-vor.mp3",
-    "bytes": 5280,
-    "sha256": "c50b979dfade14704261c22f9c50e69ca12f45a083659bb6b9f7a20fd12ff225"
-   },
-   "seconds": 1.32
-  },
-  "bf_emma/pumpkin-drop": {
-   "ogg": {
-    "file": "bf_emma/pumpkin-drop.ogg",
-    "bytes": 3183,
-    "sha256": "b0b66d29170c351b7d200c18557af438d5022f2e8cc47faf11ee496c3ed3f4ac"
-   },
-   "mp3": {
-    "file": "bf_emma/pumpkin-drop.mp3",
-    "bytes": 4224,
-    "sha256": "5bce121323db6e0b388571b37c05a62f2edda43e669aa3c5d09c3ffbdfad336c"
-   },
-   "seconds": 1.056
-  },
-  "bf_emma/drop-boss": {
-   "ogg": {
-    "file": "bf_emma/drop-boss.ogg",
-    "bytes": 2748,
-    "sha256": "f3eec8319b4a33a13a837f2a505201b8095d30ee6e358dd7c095b7816c6c2a4d"
-   },
-   "mp3": {
-    "file": "bf_emma/drop-boss.mp3",
-    "bytes": 3648,
-    "sha256": "2ce1127626bd4191f224cbc5552caf2a15fafa9041e0fc2d82b6578942f807f2"
-   },
-   "seconds": 0.912
+   "seconds": 1.097,
+   "words": [
+    "front-royal"
+   ],
+   "at": "any"
   },
   "bm_fable/front-royal": {
    "ogg": {
     "file": "bm_fable/front-royal.ogg",
-    "bytes": 3393,
-    "sha256": "2de92074d11de11e265b19612c3070fbfc0cb163e06a74fc81f634b3d832c3dc"
+    "bytes": 2576,
+    "sha256": "ceeebaedd090bb27c27450bb1b61cc5336aa169eab6155a702e79d43d462b623"
    },
    "mp3": {
     "file": "bm_fable/front-royal.mp3",
-    "bytes": 4704,
-    "sha256": "8c7705c327603f52d779eddabb13706936804000a57222298813adf920a7958b"
+    "bytes": 3024,
+    "sha256": "0dfedb956e916c69fbbf7a44aeb8fa230e15608b38aefb84456523eb36cd22d3"
    },
-   "seconds": 1.176
+   "seconds": 0.945,
+   "words": [
+    "front-royal"
+   ],
+   "at": "any"
+  },
+  "af_heart/potomac-approach": {
+   "ogg": {
+    "file": "af_heart/potomac-approach.ogg",
+    "bytes": 2954,
+    "sha256": "48f42edc113012603b652a68f427bfde31d7a9fb3efe1aa1925f965c59fd5737"
+   },
+   "mp3": {
+    "file": "af_heart/potomac-approach.mp3",
+    "bytes": 3600,
+    "sha256": "8e69cd8940612fd0ca7cac73743f600c31a3eed32a5240b07ac55862f1d4bbe9"
+   },
+   "seconds": 1.147,
+   "words": [
+    "potomac-approach"
+   ],
+   "at": "any"
+  },
+  "am_michael/potomac-approach": {
+   "ogg": {
+    "file": "am_michael/potomac-approach.ogg",
+    "bytes": 3402,
+    "sha256": "10e0c4ea4bd57d2b5fbd58e9f9ee371e9dfa544a0212be88280357d152c9b8bc"
+   },
+   "mp3": {
+    "file": "am_michael/potomac-approach.mp3",
+    "bytes": 4032,
+    "sha256": "a5134e1516c2dfa46123f40ebfb0a3be09977ca1b213226dd0583f2f2fdab8a5"
+   },
+   "seconds": 1.296,
+   "words": [
+    "potomac-approach"
+   ],
+   "at": "any"
+  },
+  "bf_emma/potomac-approach": {
+   "ogg": {
+    "file": "bf_emma/potomac-approach.ogg",
+    "bytes": 3382,
+    "sha256": "e846582cad428e62720f8534210cae3925566989fb080d2ae0bf5c765966ef1b"
+   },
+   "mp3": {
+    "file": "bf_emma/potomac-approach.mp3",
+    "bytes": 4104,
+    "sha256": "9141b3167cb0c21e8aadc5f11abe3919482689d322e8469b40cd57a35daa533b"
+   },
+   "seconds": 1.321,
+   "words": [
+    "potomac-approach"
+   ],
+   "at": "any"
   },
   "bm_fable/potomac-approach": {
    "ogg": {
     "file": "bm_fable/potomac-approach.ogg",
-    "bytes": 4452,
-    "sha256": "7173e9cdef8c23b2f9951f666a0ab7bf5a1a568035438ce6a7f92a72d72dd460"
+    "bytes": 3502,
+    "sha256": "3e8f94b520a3c7842083341cac8e7704fc3539a9541674fab8b45c4c87610c6b"
    },
    "mp3": {
     "file": "bm_fable/potomac-approach.mp3",
-    "bytes": 6240,
-    "sha256": "b202df4b4becaef282bc8739b916bcac44b9a38f3b69a7c3055d8fa51a673080"
+    "bytes": 4248,
+    "sha256": "39615b1d0aefe868acf7ce19eb1b55731adf38f187541148c10468e2f595f655"
    },
-   "seconds": 1.56
+   "seconds": 1.374,
+   "words": [
+    "potomac-approach"
+   ],
+   "at": "any"
+  },
+  "af_heart/winchester": {
+   "ogg": {
+    "file": "af_heart/winchester.ogg",
+    "bytes": 2308,
+    "sha256": "cf075981b286569b7643742db768838f4a94cf575ff856077c8eda49841b703c"
+   },
+   "mp3": {
+    "file": "af_heart/winchester.mp3",
+    "bytes": 2808,
+    "sha256": "0d654e2583e82232ca390f5047bef149211c7ab853a93158fd0855e5b950d468"
+   },
+   "seconds": 0.884,
+   "words": [
+    "winchester"
+   ],
+   "at": "any"
+  },
+  "am_michael/winchester": {
+   "ogg": {
+    "file": "am_michael/winchester.ogg",
+    "bytes": 2601,
+    "sha256": "20a3fc685569264b55e5db11ab4f88388e415d895529a9cd11a7fc35884e5fd0"
+   },
+   "mp3": {
+    "file": "am_michael/winchester.mp3",
+    "bytes": 3168,
+    "sha256": "9b40b221e5c9fc03ca6053ee354316190406b994f1b8074ea34f83b4cd18a169"
+   },
+   "seconds": 0.998,
+   "words": [
+    "winchester"
+   ],
+   "at": "any"
+  },
+  "bf_emma/winchester": {
+   "ogg": {
+    "file": "bf_emma/winchester.ogg",
+    "bytes": 2395,
+    "sha256": "0fe868a96ab4a6ebbb566741cb248ca223b1d0ce2236e8b35ccf0c0e7f38ada7"
+   },
+   "mp3": {
+    "file": "bf_emma/winchester.mp3",
+    "bytes": 2952,
+    "sha256": "51e74364e260d57775bae7b5c64d329a504f6d1c001bc977231e23b09105a81f"
+   },
+   "seconds": 0.919,
+   "words": [
+    "winchester"
+   ],
+   "at": "any"
   },
   "bm_fable/winchester": {
    "ogg": {
     "file": "bm_fable/winchester.ogg",
-    "bytes": 3115,
-    "sha256": "424d5fde3cd3e322e291a93c8d508ca32770bccad99db603f41194f1076ace83"
+    "bytes": 2415,
+    "sha256": "16ede3624aec94f39c957d8a76ceaff78edf8c037187a2040f2c1a94034c32d0"
    },
    "mp3": {
     "file": "bm_fable/winchester.mp3",
-    "bytes": 4224,
-    "sha256": "91c677d9d53e894b53671c5027c2c2bd93bac5b2c2804055fc54a58bf8eaa827"
+    "bytes": 2736,
+    "sha256": "3b98bd9fabb197d169f9c5d6545115c5c43b706ad8a5422cbb1bf3d5f0233897"
    },
-   "seconds": 1.056
+   "seconds": 0.861,
+   "words": [
+    "winchester"
+   ],
+   "at": "any"
+  },
+  "af_heart/luray": {
+   "ogg": {
+    "file": "af_heart/luray.ogg",
+    "bytes": 1713,
+    "sha256": "72919523c7dae8380bba7325d215615240cc1e7fca6d62637aa60960e1c7daa5"
+   },
+   "mp3": {
+    "file": "af_heart/luray.mp3",
+    "bytes": 2160,
+    "sha256": "66c39760fe1f436f56b5f4d37ba9d381f5a98b3bc1ad68492e3e5c15eddd0c96"
+   },
+   "seconds": 0.669,
+   "words": [
+    "luray"
+   ],
+   "at": "any"
+  },
+  "am_michael/luray": {
+   "ogg": {
+    "file": "am_michael/luray.ogg",
+    "bytes": 1829,
+    "sha256": "3f1e40d39d4a3e7e6c997e3f8bed0e29bef6d2f8a123d94abd5916aff16f5b4a"
+   },
+   "mp3": {
+    "file": "am_michael/luray.mp3",
+    "bytes": 2160,
+    "sha256": "2a396fe8139af7d6da9dde0f35eb5021091f0048b0c3b58c74d467735c531b5b"
+   },
+   "seconds": 0.667,
+   "words": [
+    "luray"
+   ],
+   "at": "any"
+  },
+  "bf_emma/luray": {
+   "ogg": {
+    "file": "bf_emma/luray.ogg",
+    "bytes": 1771,
+    "sha256": "dbe7fe88315f851cd4b6d5cc8f4b0ea01a7a71c0b4f12cea6f3b784911d6d4ea"
+   },
+   "mp3": {
+    "file": "bf_emma/luray.mp3",
+    "bytes": 2088,
+    "sha256": "da2c27aed17ee14e9d3ab98d6ea286272ba43366154d57b3aa3b4db18d02a4d1"
+   },
+   "seconds": 0.642,
+   "words": [
+    "luray"
+   ],
+   "at": "any"
   },
   "bm_fable/luray": {
    "ogg": {
     "file": "bm_fable/luray.ogg",
-    "bytes": 2548,
-    "sha256": "561d57c4a1023834f9ab4785fa4aa4e6e019b1ea03b045735ce9918435142a8a"
+    "bytes": 1894,
+    "sha256": "63169fd97fa08673b3f6181b8d5a593f838081e4de1a4b86aa5dd13695319354"
    },
    "mp3": {
     "file": "bm_fable/luray.mp3",
-    "bytes": 3456,
-    "sha256": "7017def2972dce8ccaa31e6743266b34323a728860b50b25bab110e6a0c49ec3"
+    "bytes": 2232,
+    "sha256": "67ab5cf1440bb7a3ca8b5858014e68307cda8cbbc2162ec5461f855dd3f2966e"
    },
-   "seconds": 0.864
+   "seconds": 0.699,
+   "words": [
+    "luray"
+   ],
+   "at": "any"
+  },
+  "af_heart/shenandoah-national-park": {
+   "ogg": {
+    "file": "af_heart/shenandoah-national-park.ogg",
+    "bytes": 3981,
+    "sha256": "7a0d40b327291decfc0ce2bb313c25a30c0be3841a6b23626a548d398a5586fe"
+   },
+   "mp3": {
+    "file": "af_heart/shenandoah-national-park.mp3",
+    "bytes": 4824,
+    "sha256": "123c35e14585423f23bcc622a7ebac7f6aa30fc63c8c7494fe0a5b24fc15d8bf"
+   },
+   "seconds": 1.545,
+   "words": [
+    "shenandoah-national-park"
+   ],
+   "at": "any"
+  },
+  "am_michael/shenandoah-national-park": {
+   "ogg": {
+    "file": "am_michael/shenandoah-national-park.ogg",
+    "bytes": 4528,
+    "sha256": "4212fa9a31b119a7610e80adf3a9514edb5c0b957bf661e3ee27bee612194c73"
+   },
+   "mp3": {
+    "file": "am_michael/shenandoah-national-park.mp3",
+    "bytes": 5400,
+    "sha256": "e2a3e7375b4ead968bd824b4fa6efc2ac2ba5d5005cd175732de5e72392f52ab"
+   },
+   "seconds": 1.744,
+   "words": [
+    "shenandoah-national-park"
+   ],
+   "at": "any"
+  },
+  "bf_emma/shenandoah-national-park": {
+   "ogg": {
+    "file": "bf_emma/shenandoah-national-park.ogg",
+    "bytes": 4432,
+    "sha256": "8bb482923c3a9cada293dc208e133e9ebad917d7e39b2ddbe2349c91fcc0e449"
+   },
+   "mp3": {
+    "file": "bf_emma/shenandoah-national-park.mp3",
+    "bytes": 5544,
+    "sha256": "1e297e15ec1f2ed950b0866216a7489cc59d8dab629c7b8403f79c5e2e8053f3"
+   },
+   "seconds": 1.791,
+   "words": [
+    "shenandoah-national-park"
+   ],
+   "at": "any"
   },
   "bm_fable/shenandoah-national-park": {
    "ogg": {
     "file": "bm_fable/shenandoah-national-park.ogg",
-    "bytes": 6314,
-    "sha256": "9bb490ec5cd93f8a3bdc23ff3a2381f8ccaab2f1e8a420814ca66ba63aa4bfa7"
+    "bytes": 4879,
+    "sha256": "14e5cebcd835b28bba75c5ee1bf03a747905bfcf5e1ff6564cd822877b263e22"
    },
    "mp3": {
     "file": "bm_fable/shenandoah-national-park.mp3",
-    "bytes": 8832,
-    "sha256": "fb11ef3e154e6e1a22af0cf00410f0e47f2fccfd86cae8e56dbc4145b89ce6c1"
+    "bytes": 5976,
+    "sha256": "c88bfddef16394fc05b362170e99ecdab6f2411fb184638152fd3db630c2140c"
    },
-   "seconds": 2.208
+   "seconds": 1.947,
+   "words": [
+    "shenandoah-national-park"
+   ],
+   "at": "any"
+  },
+  "af_heart/the-dulles-mode-c-veil": {
+   "ogg": {
+    "file": "af_heart/the-dulles-mode-c-veil.ogg",
+    "bytes": 3642,
+    "sha256": "44b9e44a3ffc37deb87b2105967da6250a8ca1736a75c99887fda5b44066fa24"
+   },
+   "mp3": {
+    "file": "af_heart/the-dulles-mode-c-veil.mp3",
+    "bytes": 4464,
+    "sha256": "983e2f4fc3e94336fadb90cf34967f937ae1b396e74c31b89a4246a6378f87e5"
+   },
+   "seconds": 1.446,
+   "words": [
+    "the-dulles-mode-c-veil"
+   ],
+   "at": "any"
+  },
+  "am_michael/the-dulles-mode-c-veil": {
+   "ogg": {
+    "file": "am_michael/the-dulles-mode-c-veil.ogg",
+    "bytes": 4172,
+    "sha256": "382ea5a487ed2d9865660501d3751fd2c262d57702fda4f0e40573799897995f"
+   },
+   "mp3": {
+    "file": "am_michael/the-dulles-mode-c-veil.mp3",
+    "bytes": 5040,
+    "sha256": "766dd49538be6376480af194b892844b5ed9d2a1a6eb7e0a4558f84b94c6c2a3"
+   },
+   "seconds": 1.621,
+   "words": [
+    "the-dulles-mode-c-veil"
+   ],
+   "at": "any"
+  },
+  "bf_emma/the-dulles-mode-c-veil": {
+   "ogg": {
+    "file": "bf_emma/the-dulles-mode-c-veil.ogg",
+    "bytes": 4390,
+    "sha256": "2dc5c27855bdc5c0380b9eab3921357eb314fa8ddf517d85a8df394eebc928f2"
+   },
+   "mp3": {
+    "file": "bf_emma/the-dulles-mode-c-veil.mp3",
+    "bytes": 5544,
+    "sha256": "fd0b42b9448dda7c538aa6f836bc35d9e503fd76fe1d6c4ea11bdebd96f7a8b3"
+   },
+   "seconds": 1.796,
+   "words": [
+    "the-dulles-mode-c-veil"
+   ],
+   "at": "any"
   },
   "bm_fable/the-dulles-mode-c-veil": {
    "ogg": {
     "file": "bm_fable/the-dulles-mode-c-veil.ogg",
-    "bytes": 5931,
-    "sha256": "feb93a07d911aca0c4311c9f5efb1a298231df41b8a67bca5abdb5f6ff101bd1"
+    "bytes": 4685,
+    "sha256": "cd884e5d0f85e1f5ea31dfb2e7f365138810ec00ac29f0484783eff282276850"
    },
    "mp3": {
     "file": "bm_fable/the-dulles-mode-c-veil.mp3",
-    "bytes": 8256,
-    "sha256": "cc77cf59696261694fc6f4ca38f164955002aa8ac9e00aad99ccc35b1b7ccb1c"
+    "bytes": 5688,
+    "sha256": "3bc07b6133b3e8a6d6da63853cc26dd6f27ea8f575a582bf2524732721e1c8c0"
    },
-   "seconds": 2.064
+   "seconds": 1.847,
+   "words": [
+    "the-dulles-mode-c-veil"
+   ],
+   "at": "any"
+  },
+  "af_heart/the-washington-class-bravo": {
+   "ogg": {
+    "file": "af_heart/the-washington-class-bravo.ogg",
+    "bytes": 4152,
+    "sha256": "59843fddbf5918ed872ffeed164be499e8b65bd407e1dd1134f235af84fbe8c2"
+   },
+   "mp3": {
+    "file": "af_heart/the-washington-class-bravo.mp3",
+    "bytes": 5040,
+    "sha256": "9033dfc0976450daef6d0e157c31099e2edecb57bfbe1d679ca53fa0ba99241c"
+   },
+   "seconds": 1.621,
+   "words": [
+    "the-washington-class-bravo"
+   ],
+   "at": "any"
+  },
+  "am_michael/the-washington-class-bravo": {
+   "ogg": {
+    "file": "am_michael/the-washington-class-bravo.ogg",
+    "bytes": 4646,
+    "sha256": "ce6335f733445ec5e937b5799443d8da781f2922d082e9efb16e45e46d6513eb"
+   },
+   "mp3": {
+    "file": "am_michael/the-washington-class-bravo.mp3",
+    "bytes": 5544,
+    "sha256": "fdb9ec7d801b1fa2aa6d354ddb6f7e254e4d6c09f12a47859e8d537afd1be1d9"
+   },
+   "seconds": 1.796,
+   "words": [
+    "the-washington-class-bravo"
+   ],
+   "at": "any"
+  },
+  "bf_emma/the-washington-class-bravo": {
+   "ogg": {
+    "file": "bf_emma/the-washington-class-bravo.ogg",
+    "bytes": 4774,
+    "sha256": "565e7cae44f305d24b2f2ece5148020ee7f9d5851da31f8fae24dbcea9606b49"
+   },
+   "mp3": {
+    "file": "bf_emma/the-washington-class-bravo.mp3",
+    "bytes": 5904,
+    "sha256": "751ebaf418fe70d762307e69e0343bd7b4ae584844150aeacf5d4b0efc726dd0"
+   },
+   "seconds": 1.921,
+   "words": [
+    "the-washington-class-bravo"
+   ],
+   "at": "any"
   },
   "bm_fable/the-washington-class-bravo": {
    "ogg": {
     "file": "bm_fable/the-washington-class-bravo.ogg",
-    "bytes": 6561,
-    "sha256": "b50d1de5cc07912bbece65ec954402ff60de2b3e8c3b020b6ca355a6523ed00f"
+    "bytes": 5299,
+    "sha256": "464a1ee36b4b729bd65883e444fc146e83c73c0061f26858cb27ea07589c35fb"
    },
    "mp3": {
     "file": "bm_fable/the-washington-class-bravo.mp3",
-    "bytes": 9216,
-    "sha256": "4a0c2412e6a550ca25eb10fd8e8b0a1a9d78153f95b1ae4e0e82ce9c2f771ffd"
+    "bytes": 6480,
+    "sha256": "a9cc91f92a5b209dd62bc45ebc6571db1b68af75a10f1c897b8fbece390608ac"
    },
-   "seconds": 2.304
+   "seconds": 2.111,
+   "words": [
+    "the-washington-class-bravo"
+   ],
+   "at": "any"
+  },
+  "af_heart/the-washington-special-flight-rules-area": {
+   "ogg": {
+    "file": "af_heart/the-washington-special-flight-rules-area.ogg",
+    "bytes": 5731,
+    "sha256": "6c68ab3eca5c8e092e82192c3aa6d8d73a8814d7be37aa05f2c306d3d8e759d3"
+   },
+   "mp3": {
+    "file": "af_heart/the-washington-special-flight-rules-area.mp3",
+    "bytes": 6840,
+    "sha256": "787e632de493040f3310b2f094cd0e49531323069c15beae940a0ef20b66f367"
+   },
+   "seconds": 2.221,
+   "words": [
+    "the-washington-special-flight-rules-area"
+   ],
+   "at": "any"
+  },
+  "am_michael/the-washington-special-flight-rules-area": {
+   "ogg": {
+    "file": "am_michael/the-washington-special-flight-rules-area.ogg",
+    "bytes": 6199,
+    "sha256": "68823af7405e912de84fa42719b4c8551a2f574f433e064f050ee8ebbd616067"
+   },
+   "mp3": {
+    "file": "am_michael/the-washington-special-flight-rules-area.mp3",
+    "bytes": 7344,
+    "sha256": "a90395b429e1bbebc4d1974201aee34c751c567866fed754d05aaf5893bb26da"
+   },
+   "seconds": 2.397,
+   "words": [
+    "the-washington-special-flight-rules-area"
+   ],
+   "at": "any"
+  },
+  "bf_emma/the-washington-special-flight-rules-area": {
+   "ogg": {
+    "file": "bf_emma/the-washington-special-flight-rules-area.ogg",
+    "bytes": 6183,
+    "sha256": "39227fabf314047d0ee0ede3d1cbd88c69d982a894ab94f68c027caed141639f"
+   },
+   "mp3": {
+    "file": "bf_emma/the-washington-special-flight-rules-area.mp3",
+    "bytes": 7632,
+    "sha256": "8f4df6f5cb82e1ecf8d5b7f163b0821e37fcbdc4f31e9e75a737e6a89772ccaa"
+   },
+   "seconds": 2.497,
+   "words": [
+    "the-washington-special-flight-rules-area"
+   ],
+   "at": "any"
   },
   "bm_fable/the-washington-special-flight-rules-area": {
    "ogg": {
     "file": "bm_fable/the-washington-special-flight-rules-area.ogg",
-    "bytes": 8640,
-    "sha256": "438752a21d8cfa84cc3e6b58d7ee87cb8807af9bc6e9a3b1a0af5e3e81d07bb3"
+    "bytes": 6775,
+    "sha256": "42dbef1db688eb4a1ab3bdf8c9300286f1024155606d96e744eeb493810dc9d4"
    },
    "mp3": {
     "file": "bm_fable/the-washington-special-flight-rules-area.mp3",
-    "bytes": 12000,
-    "sha256": "d7ab8932affdf260f0e4454960b8f0c537e15d7f32c1591f8646733acd9c7157"
+    "bytes": 8208,
+    "sha256": "dd27b672f8c80ba67a5a0493bc6e3ee5022b7475faba91269517a806092a39e0"
    },
-   "seconds": 3.0
+   "seconds": 2.671,
+   "words": [
+    "the-washington-special-flight-rules-area"
+   ],
+   "at": "any"
+  },
+  "af_heart/restricted-area-six-six-zero-eight-alfa": {
+   "ogg": {
+    "file": "af_heart/restricted-area-six-six-zero-eight-alfa.ogg",
+    "bytes": 6085,
+    "sha256": "f814d36f2bc543b03107ca95994d12f62d1b955962ee93ca6aa5852977cbc620"
+   },
+   "mp3": {
+    "file": "af_heart/restricted-area-six-six-zero-eight-alfa.mp3",
+    "bytes": 7200,
+    "sha256": "bc2b7c0deca758ce00c28a7564cb6b25a4a64e01b6be049ac9e83be69eb3666d"
+   },
+   "seconds": 2.346,
+   "words": [
+    "restricted-area-six-six-zero-eight-alfa"
+   ],
+   "at": "any"
+  },
+  "am_michael/restricted-area-six-six-zero-eight-alfa": {
+   "ogg": {
+    "file": "am_michael/restricted-area-six-six-zero-eight-alfa.ogg",
+    "bytes": 6737,
+    "sha256": "015694ec388d09ab5a53b24e5a6f8ae153d99e92fc199bbbdc3189b4d6f1733d"
+   },
+   "mp3": {
+    "file": "am_michael/restricted-area-six-six-zero-eight-alfa.mp3",
+    "bytes": 7920,
+    "sha256": "5337fed9b3581368d5bfe09047bd57944b729d5380bdd2e3e13a671ed57afd24"
+   },
+   "seconds": 2.596,
+   "words": [
+    "restricted-area-six-six-zero-eight-alfa"
+   ],
+   "at": "any"
+  },
+  "bf_emma/restricted-area-six-six-zero-eight-alfa": {
+   "ogg": {
+    "file": "bf_emma/restricted-area-six-six-zero-eight-alfa.ogg",
+    "bytes": 7153,
+    "sha256": "15debadc15a1cbea2df721d1c0c2d3987248922dd1f21bee460fa908fece1553"
+   },
+   "mp3": {
+    "file": "bf_emma/restricted-area-six-six-zero-eight-alfa.mp3",
+    "bytes": 8784,
+    "sha256": "776916bd347d3b287c27fe3f3ecad786955825209279de7399e3d1e471209f7d"
+   },
+   "seconds": 2.872,
+   "words": [
+    "restricted-area-six-six-zero-eight-alfa"
+   ],
+   "at": "any"
   },
   "bm_fable/restricted-area-six-six-zero-eight-alfa": {
    "ogg": {
     "file": "bm_fable/restricted-area-six-six-zero-eight-alfa.ogg",
-    "bytes": 9930,
-    "sha256": "45345a367b6ed3c3a8c28a5341247f83470ab24dd9cf1d1dc8cae7499e452ab2"
+    "bytes": 7931,
+    "sha256": "5f93fb6747bc10503c8ef5288500394614499c66548209153c9ef57c7ba2f635"
    },
    "mp3": {
     "file": "bm_fable/restricted-area-six-six-zero-eight-alfa.mp3",
-    "bytes": 13536,
-    "sha256": "cd3cc184873ca1010249bd53b1f8ced9b7ad069d83b67b0b427c9a9785658167"
+    "bytes": 9504,
+    "sha256": "d28fdd784b55eaa45dfcf88d1c8791e5a7b9675f70e1a4708d398b6eb5097530"
    },
-   "seconds": 3.384
+   "seconds": 3.11,
+   "words": [
+    "restricted-area-six-six-zero-eight-alfa"
+   ],
+   "at": "any"
+  },
+  "af_heart/front-royal-town": {
+   "ogg": {
+    "file": "af_heart/front-royal-town.ogg",
+    "bytes": 2868,
+    "sha256": "dbbc880ccc4d454a25d9f87141cd438c1e3ff438ff13b007f52b2ce632563533"
+   },
+   "mp3": {
+    "file": "af_heart/front-royal-town.mp3",
+    "bytes": 3456,
+    "sha256": "2cf97a1aeb70a424a1b6cc00ec14752b019a17ac041a4ec3f8ab68b112f596e6"
+   },
+   "seconds": 1.098,
+   "words": [
+    "front-royal-town"
+   ],
+   "at": "any"
+  },
+  "am_michael/front-royal-town": {
+   "ogg": {
+    "file": "am_michael/front-royal-town.ogg",
+    "bytes": 3358,
+    "sha256": "35a66ad081b292c69bea3b6fb6e5a93fbc36482f5700c6c9ccb8a58f1dd6864c"
+   },
+   "mp3": {
+    "file": "am_michael/front-royal-town.mp3",
+    "bytes": 4032,
+    "sha256": "16acd6f2e0999802d475ece1f8d8ed8654adf515a8f5e64c5a0af189de7e0aaa"
+   },
+   "seconds": 1.286,
+   "words": [
+    "front-royal-town"
+   ],
+   "at": "any"
+  },
+  "bf_emma/front-royal-town": {
+   "ogg": {
+    "file": "bf_emma/front-royal-town.ogg",
+    "bytes": 3540,
+    "sha256": "d34898633dc3f3084d79bce1e3b95be32c9a017da8dc3da0be3058075eb0bfc2"
+   },
+   "mp3": {
+    "file": "bf_emma/front-royal-town.mp3",
+    "bytes": 4392,
+    "sha256": "9b27cc8b88a4a7a24cb818a05184b8afc52c847f59a0a70085ba08c809cec3c0"
+   },
+   "seconds": 1.419,
+   "words": [
+    "front-royal-town"
+   ],
+   "at": "any"
   },
   "bm_fable/front-royal-town": {
    "ogg": {
     "file": "bm_fable/front-royal-town.ogg",
-    "bytes": 4873,
-    "sha256": "a6761dd8028aac31cf51b172d9f339a081af0bcda39fab4da0933baa83e56370"
+    "bytes": 3645,
+    "sha256": "881b458a3a016ac9e0a4527e741ecd15fe0fd24e25713b5d649eafd885c96273"
    },
    "mp3": {
     "file": "bm_fable/front-royal-town.mp3",
-    "bytes": 6912,
-    "sha256": "f0345553ec75e9db1d2372569cb9a1ae9bcb093c9599f1ad3fe2d4bdc3ba2bdc"
+    "bytes": 4392,
+    "sha256": "091481d63bd1a7356e6851ce3c2d4ea32fcbb218d3dea2edb67fbf42c76210bb"
    },
-   "seconds": 1.728
+   "seconds": 1.42,
+   "words": [
+    "front-royal-town"
+   ],
+   "at": "any"
+  },
+  "af_heart/the-linden-vor": {
+   "ogg": {
+    "file": "af_heart/the-linden-vor.ogg",
+    "bytes": 3029,
+    "sha256": "06476de3e18383e33f6e4d1b3617c4a763348d18b2bbc197f8fe074bb26b9359"
+   },
+   "mp3": {
+    "file": "af_heart/the-linden-vor.mp3",
+    "bytes": 3600,
+    "sha256": "50ac81b97c050a3ad8ad8219c5a67d7d6b52de8660b3cff4ff14dbf87fd59bbb"
+   },
+   "seconds": 1.147,
+   "words": [
+    "the-linden-vor"
+   ],
+   "at": "any"
+  },
+  "am_michael/the-linden-vor": {
+   "ogg": {
+    "file": "am_michael/the-linden-vor.ogg",
+    "bytes": 3499,
+    "sha256": "0d4eebc8e7316bab3dae043e9ff5fac2f001d8fbdc8b3df6087e0d165dc634a0"
+   },
+   "mp3": {
+    "file": "am_michael/the-linden-vor.mp3",
+    "bytes": 4104,
+    "sha256": "40ddb4f20fdca6134a9d0521247fcac50b18440d8f3b690fcf69a8ff3032a0cb"
+   },
+   "seconds": 1.321,
+   "words": [
+    "the-linden-vor"
+   ],
+   "at": "any"
+  },
+  "bf_emma/the-linden-vor": {
+   "ogg": {
+    "file": "bf_emma/the-linden-vor.ogg",
+    "bytes": 3547,
+    "sha256": "1a7d802709dad6b57389b3f100c1b528a9df1de987b04afa8a96eea34ca7622c"
+   },
+   "mp3": {
+    "file": "bf_emma/the-linden-vor.mp3",
+    "bytes": 4392,
+    "sha256": "fc4583bce9bdb619f1fce0ac46e04ff8dc57e2e08416dcc8e4012c0a07f9ca1b"
+   },
+   "seconds": 1.421,
+   "words": [
+    "the-linden-vor"
+   ],
+   "at": "any"
   },
   "bm_fable/the-linden-vor": {
    "ogg": {
     "file": "bm_fable/the-linden-vor.ogg",
-    "bytes": 4506,
-    "sha256": "f4b6555b336aabf1f70d5cccbf2dd6f8da67d726bb79d31ba501684e8e7e9a98"
+    "bytes": 3478,
+    "sha256": "d2daef2101c62ea57faca647dab54773e55f0206bef8799520f5d3a72432b923"
    },
    "mp3": {
     "file": "bm_fable/the-linden-vor.mp3",
-    "bytes": 6144,
-    "sha256": "5e943588334625037918cdbcbc41ecccd3aa9ac6da2408d9d2bc8f02a4c158a7"
+    "bytes": 4032,
+    "sha256": "3998366065be01883a9127d0a1f299a0bd8f94888ce2f20f8f276285e66a1564"
    },
-   "seconds": 1.536
+   "seconds": 1.296,
+   "words": [
+    "the-linden-vor"
+   ],
+   "at": "any"
+  },
+  "af_heart/pumpkin-drop": {
+   "ogg": {
+    "file": "af_heart/pumpkin-drop.ogg",
+    "bytes": 2636,
+    "sha256": "6e4ca708aa11fc40b46b993f79cfb6a44efef50a593635e4cece9ae7ac859da4"
+   },
+   "mp3": {
+    "file": "af_heart/pumpkin-drop.mp3",
+    "bytes": 3240,
+    "sha256": "156441f4cd2dda7aaa45e87b4e555d23f08d46363bd373fb508a722aa289ecf3"
+   },
+   "seconds": 1.022,
+   "words": [
+    "pumpkin-drop"
+   ],
+   "at": "any"
+  },
+  "am_michael/pumpkin-drop": {
+   "ogg": {
+    "file": "am_michael/pumpkin-drop.ogg",
+    "bytes": 2769,
+    "sha256": "ffbbfdbe1c5fa2de64ccee7d3d1f45036e2405829a0f0bed9bae83104a41d4a7"
+   },
+   "mp3": {
+    "file": "am_michael/pumpkin-drop.mp3",
+    "bytes": 3312,
+    "sha256": "0ab0d4d50ad0c7cdc025e33e601846065be4ac202df74391aa1336da76c63be6"
+   },
+   "seconds": 1.046,
+   "words": [
+    "pumpkin-drop"
+   ],
+   "at": "any"
+  },
+  "bf_emma/pumpkin-drop": {
+   "ogg": {
+    "file": "bf_emma/pumpkin-drop.ogg",
+    "bytes": 3008,
+    "sha256": "6486e357aef6bc4a15d68424a0a2a262b8c842abec43f969508a9a98d599ef69"
+   },
+   "mp3": {
+    "file": "bf_emma/pumpkin-drop.mp3",
+    "bytes": 3672,
+    "sha256": "d8094b8afc2898f16a3512904189c57695033e0eef777795e4b55ecd921d5956"
+   },
+   "seconds": 1.171,
+   "words": [
+    "pumpkin-drop"
+   ],
+   "at": "any"
   },
   "bm_fable/pumpkin-drop": {
    "ogg": {
     "file": "bm_fable/pumpkin-drop.ogg",
-    "bytes": 3631,
-    "sha256": "b28912af61f4394e25f1d1763e5b82eb2571a8bd5d979415997f703898207cf0"
+    "bytes": 2763,
+    "sha256": "989e0bc43b76cbe528a092d29a7dacb703f33670f407fb9130f8847eae70a4c2"
    },
    "mp3": {
     "file": "bm_fable/pumpkin-drop.mp3",
-    "bytes": 4992,
-    "sha256": "d0917a9d1e1689cc2498ad80d23e62cc9be6448bcd427fff18c05853a66c4ff4"
+    "bytes": 3312,
+    "sha256": "be6e0f107cff223135778a5b679424120e148520844b2490887ada43d36a2a29"
    },
-   "seconds": 1.248
+   "seconds": 1.053,
+   "words": [
+    "pumpkin-drop"
+   ],
+   "at": "any"
+  },
+  "af_heart/drop-boss": {
+   "ogg": {
+    "file": "af_heart/drop-boss.ogg",
+    "bytes": 2400,
+    "sha256": "a05f6d1ccf5fc1ef99770840d070233f4f59a8fb3cf82eb1e76244963a7cea79"
+   },
+   "mp3": {
+    "file": "af_heart/drop-boss.mp3",
+    "bytes": 2952,
+    "sha256": "a04d79e26524380b8e01df54334358e68bfe923696816eead2ea82d3db7e60bd"
+   },
+   "seconds": 0.921,
+   "words": [
+    "drop-boss"
+   ],
+   "at": "any"
+  },
+  "am_michael/drop-boss": {
+   "ogg": {
+    "file": "am_michael/drop-boss.ogg",
+    "bytes": 2442,
+    "sha256": "ea51ace090ee01b2101b41b38154ee2030089d9af3a9486cf64230720e35a6cf"
+   },
+   "mp3": {
+    "file": "am_michael/drop-boss.mp3",
+    "bytes": 2952,
+    "sha256": "c74a12f29e17aa9eb5bc9fefb15e304098f766bf56da46f607d28007bdce536f"
+   },
+   "seconds": 0.921,
+   "words": [
+    "drop-boss"
+   ],
+   "at": "any"
+  },
+  "bf_emma/drop-boss": {
+   "ogg": {
+    "file": "bf_emma/drop-boss.ogg",
+    "bytes": 2274,
+    "sha256": "6437ca8136affbd07d91ab40c2f42ac2c435092a2bbd155bf7ddb17e50dbcd97"
+   },
+   "mp3": {
+    "file": "bf_emma/drop-boss.mp3",
+    "bytes": 2808,
+    "sha256": "186ad29dfc4d456f277e1c0a40bc2207b271ccad5d61377c7ac327f6ef8ae42e"
+   },
+   "seconds": 0.871,
+   "words": [
+    "drop-boss"
+   ],
+   "at": "any"
   },
   "bm_fable/drop-boss": {
    "ogg": {
     "file": "bm_fable/drop-boss.ogg",
-    "bytes": 3142,
-    "sha256": "aa2f4dce8fd14cee2c15a0bf64c8b717f4c57acaa5a0e2ad2e0a9339905957d5"
+    "bytes": 2375,
+    "sha256": "e7d50cb10457e4ac4251345a9641c73585abbe992397484afa97d53abd9569dc"
    },
    "mp3": {
     "file": "bm_fable/drop-boss.mp3",
-    "bytes": 4416,
-    "sha256": "a88ff879b9835b38e1bfd60d2d46b38421d633665e0cf1d0382858f881d28c8f"
+    "bytes": 2808,
+    "sha256": "59ab650480b37aa68fc9699a0e7177451311213cc45b9675425efe0650d264a8"
    },
-   "seconds": 1.104
+   "seconds": 0.885,
+   "words": [
+    "drop-boss"
+   ],
+   "at": "any"
   }
  }
 }

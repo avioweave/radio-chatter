@@ -60,9 +60,10 @@ test('wind, counts, miles, clock, temperature, visibility, compass', () => {
   assert.equal(say.compass(315).text, 'northwest');
 });
 
-test('place names: own clip, known words, or spelled', () => {
+test('place names: own clip or plain words, never spelled letter by letter', () => {
   const vocab = new Set(['field', 'the']);
-  assert.deepEqual(say.placeName('Example Field', { vocabulary: vocab }).tokens, ['l-e', 'l-x', 'l-a', 'l-m', 'l-p', 'l-l', 'l-e', 'field']);
+  assert.deepEqual(say.placeName('Example Field', { vocabulary: vocab }).tokens, ['example', 'field']);
+  assert.ok(!say.placeName('Zyx Field').tokens.some((t) => t.startsWith('l-')));
   assert.deepEqual(say.placeName('Example Field', { vocabulary: vocab, nameClips: new Set(['example-field']) }).tokens, ['name:example-field']);
   assert.equal(say.placeName('Example Field').text, 'Example Field');
 });
