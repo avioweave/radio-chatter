@@ -1,3 +1,5 @@
+<a href="https://avioweave.github.io/"><img src="https://avioweave.github.io/brand/avioweave-icon-rounded.svg" width="32" height="32" alt="AvioWeave" align="left"></a>
+
 # AvioWeave Radio Chatter
 
 ![AvioWeave Radio Chatter: hear the traffic around you. A trainer plane flies over a small airfield at sunset beside a pilot's headset.](docs/social-preview-640.jpg)
@@ -9,6 +11,8 @@ emergencies, warnings when someone heads into restricted airspace, a fly-in cont
 airplane's own warning voices, and a flight instructor in the right seat who tells you when you are five knots fast.
 
 Live demo: https://avioweave.github.io/radio-chatter/
+
+**See the family together:** [AvioWeave Sim](https://github.com/avioweave/sim) is a browser sim where you drive and fly a real county (Warren County, Virginia). Live demo: https://avioweave.github.io/sim/ All AvioWeave libraries: https://github.com/avioweave and https://avioweave.github.io/
 
 ![The demo at 1440x760: the airport scene on the left, the radio, buttons and transcript on the right](docs/screenshots/1440-ambient.png)
 
