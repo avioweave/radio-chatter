@@ -4,7 +4,7 @@
 // airspace warnings, a target-drop event coordinator, cockpit callouts and an instructor who coaches.
 // Every place-specific fact lives in a location pack (locations/<id>/location.json); the core has none.
 // No dependencies, no build step.
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 
 export * as say from './speak.js';
 export { createRng, wrapRng } from './rng.js';

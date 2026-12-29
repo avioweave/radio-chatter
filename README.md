@@ -1,5 +1,7 @@
 # AvioWeave Radio Chatter
 
+![AvioWeave Radio Chatter: hear the traffic around you. A trainer plane flies over a small airfield at sunset beside a pilot's headset.](docs/social-preview-640.jpg)
+
 Make the sky in a browser flight sim sound alive. This library writes and voices the radio traffic you hear around a
 small airport with no control tower: pilots announcing where they are, the person at the front desk answering on the
 radio, the automated weather recording, planes talking to each other, a controller handling flight following and
@@ -174,7 +176,8 @@ locations/                 location packs (index.json lists them for the demo)
 audio/                     core voice clips + manifest.json
 scripts/                   build-voice-list.mjs, render_voices.py
 test/                      unit tests (*.test.mjs) and the browser test
-docs/                      INTEGRATION.md, MAKE-YOUR-OWN-LOCATION.md, SOURCES.md, screenshots
+docs/                      INTEGRATION.md, MAKE-YOUR-OWN-LOCATION.md, SOURCES.md, screenshots, social preview
+CHANGELOG.md               what changed in each release
 ```
 
 ## Where the facts come from

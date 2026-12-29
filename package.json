@@ -1,6 +1,6 @@
 {
   "name": "@lewismoten/avioweave-radio-chatter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "AvioWeave Radio Chatter. Believable radio traffic for a non-towered airport in a browser flight sim: self-announce calls, unicom, automated weather, emergencies, airspace warnings, event calls, cockpit callouts and an instructor, voiced with local speech clips. Part of the AvioWeave family.",
   "type": "module",
   "main": "src/index.js",
