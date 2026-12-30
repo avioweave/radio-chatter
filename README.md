@@ -2,6 +2,9 @@
 
 # AvioWeave Radio Chatter
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 ![AvioWeave Radio Chatter: hear the traffic around you. A trainer plane flies over a small airfield at sunset beside a pilot's headset.](docs/social-preview-640.jpg)
 
 Make the sky in a browser flight sim sound alive. This library writes and voices the radio traffic you hear around a
